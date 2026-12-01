@@ -16,7 +16,7 @@ description: Brand and UI/UX source of truth for Masumi, Sokosumi, and CMO.XYZ
 
 ## Overview
 
-This is the single source of truth for brand across **Masumi**, **Sokosumi**, and **CMO.XYZ**, and for UI/UX across **Masumi** and **Sokosumi**. CMO.XYZ's UI will be different.
+This is the single source of truth for brand across **Masumi**, **Sokosumi**, and **CMO.XYZ**, and for UI/UX. Masumi and Sokosumi share one set of UI rules (Section 1.10). CMO.XYZ has its own (Section 3.14).
 
 - Designers, developers, and the website team build from this file.
 - **Do not build against anything marked Open as final.**
@@ -27,14 +27,14 @@ This is the single source of truth for brand across **Masumi**, **Sokosumi**, an
 - **Sokosumi** is the workplace OS and agent marketplace.
 - **CMO.XYZ** is an autonomous marketing agent that runs on top of Sokosumi and Masumi.
 
-Masumi and Sokosumi share one brand system: one palette, one graphic language, and Inter. CMO.XYZ has its own branding and logos, so it has its own section (Section 3). All three use Iris Flower as the primary color. Masumi and Sokosumi share one set of UI/UX rules (Section 1.10), built on shadcn/ui, Tailwind, and Radix. CMO.XYZ's UI will be different, so Section 1.10 does not apply to it. CMO.XYZ uses Dela Gothic One and PP Mori (Section 3). CMO.XYZ is the only brand with a mascot and a named agent persona.
+Masumi and Sokosumi share one brand system: one palette, one graphic language, and Inter. CMO.XYZ has its own branding and logos, so it has its own section (Section 3). All three use Iris Flower as the primary color. Masumi and Sokosumi share one set of UI/UX rules (Section 1.10), built on shadcn/ui, Tailwind, and Radix. CMO.XYZ has its own UI rules (Section 3.14), so Section 1.10 does not apply to it. CMO.XYZ uses Dela Gothic One and PP Mori (Section 3). CMO.XYZ is the only brand with a mascot and a named agent persona.
 
 ### How this file is organized
 
 - **Overview (this part):** all three brands.
 - **1. Masumi:** logo, color, typography, graphic language, UI/UX rules and extended guidelines. Sokosumi shares these.
 - **2. Sokosumi:** what is specific to Sokosumi. It follows the shared parts in Section 1.
-- **3. CMO.XYZ:** its own section, with its overview, brand identity, logo, mascot, and its own rules. CMO.XYZ's UI will be different from Masumi and Sokosumi.
+- **3. CMO.XYZ:** its own section, with its overview, brand identity, logo, mascot, UI and its own rules.
 - **Governance, In process, Open decisions, Resources** come last.
 
 ### The Agentic family
@@ -83,7 +83,7 @@ With one shared palette, color does not separate the brands. These do:
 | Mascot and avatars | Not applicable | Not applicable | Locked (2D mascot), avatars Open |
 | Dark mode | Locked, values open | Locked, values open | Locked, values open |
 | Imagery, motion, templates, co-branding | TBD | TBD | TBD |
-| UI/UX rules | Locked (shadcn/ui) | Locked (shadcn/ui) | Separate. Buttons and states approved, the rest Open |
+| UI/UX rules | Locked (shadcn/ui) | Locked (shadcn/ui) | Locked, separate (Section 3.14) |
 
 ### Naming rules
 
@@ -226,7 +226,7 @@ Until these are decided, check with brand and marketing before using any of them
 
 ### 1.10 UI/UX rules (Masumi and Sokosumi)
 
-Every Masumi and Sokosumi product and surface follows these rules. CMO.XYZ's UI will be different and is not covered here (Section 3). **shadcn/ui, with Kibo UI as an approved extension, is locked as the UI/UX standard.** Brand values come from the shared tokens.
+Every Masumi and Sokosumi product and surface follows these rules. CMO.XYZ has its own rules and is not covered here (Section 3.14). **shadcn/ui, with Kibo UI as an approved extension, is locked as the UI/UX standard.** Brand values come from the shared tokens.
 
 #### 1.10.0 Implementation standard: shadcn/ui
 
@@ -705,8 +705,8 @@ CMO.XYZ is separate from the Masumi family. It is getting its own branding and l
 - **Visual guide:** `sources/cmo-xyz-brand-guide.html` shows the approved logos, colour, type, mascot and usage rules.
 - **Personality:** playful, smart, friendly.
 - **Palette:** white, black and Iris Flower `#FF51FF`, in a white-led 60 / 30 / 10 balance.
-- **Typefaces:** Dela Gothic One for headlines, PP Mori for body text.
-- **UI/UX:** separate from Masumi and Sokosumi. CMO.XYZ's UI will be different, so the rules in Section 1.10 do not apply to it. Buttons and states are approved (Section 3.14). The rest of its UI/UX rules are **Open**.
+- **Typefaces:** Dela Gothic One for headlines, PP Mori for body text. Product UI uses Inter (Section 3.14).
+- **UI/UX:** separate from Masumi and Sokosumi, so Section 1.10 does not apply to it. Its own UI rules are **Locked** (Section 3.14).
 - **Not inherited:** the Masumi logo rules (clearspace, spacing, partnerships in Section 1) do not apply to CMO.XYZ. It has its own clear space and minimum width (see Logo).
 
 ### 3.3 Logo (Locked)
@@ -846,7 +846,7 @@ Example responses from the current live build:
 | Logo | Locked |
 | Agent avatars | Open |
 | Graphic language | Follows Section 1.9 |
-| UI/UX rules (layout, elevation, shapes, components) | Open (separate from Section 1.10, will differ) |
+| UI/UX rules (layout, elevation, shapes, components) | Locked (Section 3.14) |
 
 Do not invent brand colors. Do not treat any current build or demo colors as final. If a placeholder is needed to keep building, use a neutral system default and flag it clearly as temporary in code and comments.
 
@@ -856,13 +856,13 @@ Application specs for the website, the app, and the print flier are TBD (Section
 
 ![Typography: Dela Gothic One for headlines, PP Mori for body, and the type scale](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-type.png)
 
-Headlines use Dela Gothic One. Body text uses PP Mori. Use sentence case. PP Mori is a licensed font, so its files are not stored in this repo.
+Headlines use Dela Gothic One. Body text uses PP Mori. Product UI uses Inter (Section 3.14). Use sentence case. PP Mori is a licensed font, so its files are not stored in this repo.
 
 ### 3.10 Color
 
 CMO.XYZ brand work uses white `#FFFFFF`, black `#000000` and Iris Flower `#FF51FF`, balanced 60 / 30 / 10. Text on Iris Flower is black. The earlier exploration colors (coral, amber, cyan, blue, ink, and paper) are retired.
 
-- Green is not a brand color. It is allowed for success states only (Section 1.10.2).
+- Green, yellow and red are not brand colors. In the UI, green is good, yellow is a warning or needs you, and red is wrong (Section 3.14).
 - CMO.XYZ leans on white surfaces, so it feels open and friendly.
 
 ![Colour: white #FFFFFF, black #000000, Iris #FF51FF, and black text on Iris](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-colour.png)
@@ -892,52 +892,1062 @@ CMO.XYZ has no set graphic language. It follows Section 1.9: gradients and UI or
 
 ![Logo do and don't examples: lead with the primary, use the monogram when tight, no stretching, rotating, shadows or black on black](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-do-and-dont.png)
 
-### 3.14 UI/UX rules (Buttons approved, rest Open)
+### 3.14 UI (Locked)
 
-CMO.XYZ's UI will be different from Masumi and Sokosumi, so the UI/UX rules in Section 1.10 do not apply to it. Buttons and states come from the CMO.XYZ dashboard and are approved. Layout, elevation, other components and tokens are **Open**.
+Every CMO.XYZ screen follows these rules. They were approved piece by piece and replace Section 1.10 for CMO.XYZ. The text and tables are the source of truth, the images show them.
 
-Files are in `UI/`: `cmo-xyz-buttons.css` (styles), `cmo-xyz-buttons.html` (live demo, light and dark) and `cmo-xyz-buttons-and-states.png`.
+> [!TIP]
+> **See the visual guide:** [`UI/cmo-xyz-ui-guide.html`](UI/cmo-xyz-ui-guide.html). Download it and open it in a browser. It is one web page with every part, live, in light and dark.
+>
+> [![CMO.XYZ UI guide preview](UI/cmo-xyz-ui-guide-preview.png)](UI/cmo-xyz-ui-guide.html)
 
-![CMO.XYZ buttons and states](UI/cmo-xyz-buttons-and-states.png)
+**To build with it:** load `UI/cmo-xyz-buttons.css` first, then `UI/cmo-xyz-ui.css`. Put `.cmo-light` or `.cmo-dark` on a parent to pick the theme.
 
-#### The Iris shadow
+#### The short version
 
-The Iris shadow means you can do something here. Every button that takes an action carries it. Press it and the button sinks into the shadow. Disabled buttons lose it.
+- White, black and thin 1px lines do the work. Iris is the small signal.
+- An **Iris shadow** means you can press it. A **black shadow** means you are here. Both are 3px, with no blur.
+- **Green is good, yellow is a warning or needs you, red is wrong.** Always with a word or an icon.
+- 6px corners. No pill shapes, no soft shadows, no gradients.
+- Inter for the interface, Dela Gothic One for one big headline per screen.
+- No box inside a box. Inside a card, split with a hairline.
+- One primary action per area. Small actions are underlined words.
+- Cuso shows his whole body on pages and only his face in messages.
 
-Nav items and toggle chips pick things, they don't do things. So they skip the Iris shadow and show the selected state with an outline and a light tint.
+**Jump to:** [Foundations](#3141-foundations) · [Actions](#3142-actions) · [Picking and moving](#3143-picking-and-moving) · [Input](#3144-input) · [Containers](#3145-containers) · [Feedback](#3146-feedback) · [Cuso and results](#3147-cuso-and-results) · [Final overview](#3148-final-overview)
 
-#### Button types
+#### 3.14.1 Foundations
 
-| Type | Use | Iris shadow | Selected state |
+##### States at a glance
+
+What each thing looks like at each moment. Everything after this follows these 13.
+
+| Use | Don't use |
+|---|---|
+| One clear change per state | A state shown by color alone, with no word |
+| The same look for the same state everywhere | 2 states on one thing at the same time |
+| One open card per screen | A hover look on something you can't press |
+
+<details>
+<summary><b>Every state</b> (13)</summary>
+
+![States at a glance, every state in light and dark](UI/images/ui-states-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Resting | Nothing has happened yet | Outline | White, black in dark | Iris on buttons only |
+| Pointer on it | The mouse is over something you can press | Outline | Light tint | Iris stays |
+| Pressed | The mouse or finger is down | Outline | Darker tint | Gone, button sinks 3px |
+| Typing | The cursor is in the field | 2px | White, black in dark | None |
+| Picked | You chose it from a set | Outline | Light tint | None |
+| Current | The page or step you are on | Outline | White, black in dark | Black, white in dark mode |
+| Open now | Its details are showing in the side panel | Outline | White, black in dark | Black, white in dark mode |
+| Needs you | Cuso is waiting for your answer | Outline | White, black in dark | Yellow circle |
+| Problem | Something is wrong and can be fixed | Red | White, black in dark | Red icon and words |
+| Not available | It can't be used yet | Same line, 35% | Same fill, 35% | None |
+| Worked | It went through | Outline | White, black in dark | Green check |
+| Empty | Nothing here yet | Dashed, grey | White, black in dark | None |
+| Loading | Cuso is working on it | Dashed, grey | Grey bars | None |
+
+</details>
+
+##### Lines
+
+1px lines, 6 kinds. The kind tells you what the box is for.
+
+![Lines: light, dark, use and don't use](UI/images/ui-lines.png)
+
+| Use | Don't use |
+|---|---|
+| 1px on every box, 2px only while typing, on the current tab and on a button reached with the Tab key | 3px borders, or 2px on a card |
+| A hairline inside a card, and on optional fields | Full white outlines in dark mode |
+| Dashed only when something is empty or on its way | A dark outline inside another dark outline |
+| In dark mode, white at 45% so the line stays quiet | Iris as a line color, the notification number aside |
+| Hairline boxes are all 32px tall, wide enough for their words |  |
+
+<details>
+<summary><b>Every kind</b> (7)</summary>
+
+![Lines, every state in light and dark](UI/images/ui-lines-states.png)
+
+| Kind | When | Line | Fill |
 |---|---|---|---|
-| Primary | The main action, like "Sign and start" | Yes | Not used |
-| Secondary | Other actions, like "Connect X" | Yes | Not used |
-| Icon button | An action shown as an icon, like add | Yes | Not used |
-| Nav item | Moving between pages | No | Outline and tint |
-| Toggle chip | Turning a filter or option on and off | No | Outline and tint |
+| Outline | It holds content or takes an action | Black, or white 45% in dark | - |
+| Hairline | It is less important, or waits to be picked | Black 14%, or white 20% in dark | - |
+| Dashed | Nothing is in it yet | Dashed, grey 50% | - |
+| Outline and tint | You picked it | Black, or white 70% in dark | Light tint |
+| Field line | You can type in it or tick it | Grey 50%, black when you use it | - |
+| 2px | You are typing, or it's the current tab | Typing, the current tab, the Tab key | - |
+| Red line | Something needs fixing | Red, with an icon and words | - |
 
-#### Spec
+</details>
+
+##### Shadows
+
+One hard shadow, 3px down and right, no blur. Iris means you can act. Black means you are here.
+
+![Shadows: light, dark, use and don't use](UI/images/ui-shadows.png)
+
+| Use | Don't use |
+|---|---|
+| Iris shadow on buttons that take an action | Soft or blurred shadows |
+| Black shadow on where you are, white in dark mode | Iris shadow on a card, tab, nav item or underlined word |
+| No shadow on everything else | A shadow on every card in a row |
+|  | Any size other than 3px |
+
+<details>
+<summary><b>Every kind</b> (6)</summary>
+
+![Shadows, every state in light and dark](UI/images/ui-shadows-states.png)
+
+| Kind | When | Shadow |
+|---|---|---|
+| Iris | A button that takes an action: approve, start, add | 3px Iris |
+| Iris, pressed | The mouse or finger is down | Gone, button sinks into it |
+| Black | The open card, current page or current step | 3px black, white in dark |
+| None | It shows something, or picks something | None |
+| None, not available | A button that can't be used yet | None |
+| Phone panel | The panel fills the screen | None. Back, top left |
+
+</details>
+
+##### Color
+
+Black and white do the work. Iris is the small signal. Green is good, yellow is a warning, red is wrong.
+
+![Color: light, dark, use and don't use](UI/images/ui-color.png)
+
+| Use | Don't use |
+|---|---|
+| White 60, black 30, Iris 10 | Iris as a button fill, a card background or a tint in dark mode |
+| Iris for the action shadow | White text on Iris |
+| Black text on Iris | Pink text, except the notification number |
+| Green on a dot or check, yellow and red on lines and icons | Color as the only signal |
+|  | Yellow words, they are too hard to read |
+|  | Green, yellow and red as a big fill |
+
+| Spec | Value |
+|---|---|
+| Green | #1E9E4A, #2BC25E in dark |
+| Yellow | #FFCC00 |
+| Red | #C4162A, #FF6B7A in dark |
+| Muted text | Black 62%, white 66% in dark |
+
+<details>
+<summary><b>Every state</b> (8)</summary>
+
+![Color, every state in light and dark](UI/images/ui-color-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Approved | You said yes | Outline | White, black in dark | Iris circle, white check |
+| Saved | It worked | Outline | White, black in dark | Green check |
+| Going well | All on plan | Hairline | None | Green dot |
+| Warning | It works, but not for long | Yellow | White, black in dark | Yellow triangle |
+| Wrong | It stopped | Red | White, black in dark | Red triangle and title |
+| Wrong in a field | It can't be read | Red | White, black in dark | Red triangle and words |
+| Action | You can press it | Outline | White, black in dark | Iris shadow |
+| Progress | Cuso is working | Outline | Iris | Iris fills the thin bar |
+
+</details>
+
+##### Type
+
+One loud headline per screen. Everything else is quiet Inter.
+
+![Type: light, dark, use and don't use](UI/images/ui-type.png)
+
+| Use | Don't use |
+|---|---|
+| One big headline per screen | All caps labels |
+| Sentence case everywhere | 2 headline styles on one screen |
+| 14px body, 12px labels, nothing smaller | Values bigger than 16px inside a card |
+| Numbers as digits | Text under 12px |
+
+| Spec | Value |
+|---|---|
+| Headline | Dela Gothic One, 32px, 40px on home |
+| Section title | Inter 600, 16px |
+| Value | Inter 700, 16px |
+| Body | Inter 400, 14px |
+| Label | Inter 500, 12px |
+
+##### Spacing, corners and layers
+
+White page, outlined cards. The grey tray groups cards that belong together.
+
+![Spacing, corners and layers: light, dark, use and don't use](UI/images/ui-space.png)
+
+| Use | Don't use |
+|---|---|
+| 4, 8, 12, 16, 24, 32 or 48px | A tray behind one card, a form or a chat |
+| 16px inside cards, 12px between them | Round pill shapes |
+| A tray when 2 or more cards belong together | A tray inside a tray |
+|  | Mixed corner sizes on one screen |
+
+| Spec | Value |
+|---|---|
+| Buttons, fields, cards | 6px corners |
+| Tray | 12px corners, 12px inside |
+
+<details>
+<summary><b>Every case</b> (8)</summary>
+
+![Spacing, corners and layers, every state in light and dark](UI/images/ui-space-states.png)
+
+| Case | When | Fill |
+|---|---|---|
+| Set of cards | Cards of the same kind, like the Brand tiles | Tray |
+| Cards and a side panel | The panel belongs to the open card | One tray holds both |
+| Dashboard | Cards side by side on Today | Tray |
+| One card alone | A post to approve, a pop up | No tray |
+| Form or settings | Fields down the page | No tray |
+| Chat | Messages | No tray |
+| Calendar or table | It has its own outline | No tray |
+| Inside a card | Split with a hairline | No tray |
+
+</details>
+
+##### Icons
+
+Simple 1.5px outline icons, the same color as the text beside them.
+
+![Icons: light, dark, use and don't use](UI/images/ui-icons.png)
+
+| Use | Don't use |
+|---|---|
+| 16px in buttons and nav, 20px on their own | Emoji |
+| Round line ends | Filled icons, status marks aside |
+| A word next to the icon when there is room | Iris icons, the approved check aside |
+|  | An icon alone when the meaning is a guess |
+
+| Spec | Value |
+|---|---|
+| Stroke | 1.5px |
+| Sizes | 16px and 20px |
+| Triangle | 20px or more |
+
+##### Cuso in the product
+
+Whole body with no box on pages. Just the face in messages and anywhere he needs a profile picture.
+
+![Cuso in the product: light, dark, use and don't use](UI/images/ui-cuso.png)
+
+| Use | Don't use |
+|---|---|
+| Whole body on pages, no box | The body cropped into a circle |
+| The face only as a profile picture | The whole head as a profile picture |
+| A pose or face that matches what he is doing | Recolored, stretched or redrawn |
+| A box only when the background is busy | More than one whole body on a page, the chat header aside |
+
+| Spec | Value |
+|---|---|
+| Whole body | 64px or more |
+| Face | 32px to 64px |
+| Space around it | About a fifth of the frame on each side |
+| Face corners | 6px square, or a circle |
+
+<details>
+<summary><b>Every use</b> (5)</summary>
+
+![Cuso in the product, every state in light and dark](UI/images/ui-cuso-states.png)
+
+| Use | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Whole body | Dashboards, empty pages, loading | None | None | White outline in dark |
+| Square face | Messages and comments, the default | Outline | Iris | 6px corners |
+| Round face | Where the other app makes it round, like X | Outline | Iris | Circle |
+| In a box | Only over a photo or a busy background | Outline | White | 6px corners |
+| Picking a face | In settings, 6 to choose from | Hairline, outline when picked | Iris on all 6 | Picked one has a bold name |
+
+</details>
+
+#### 3.14.2 Actions
+
+##### Buttons
+
+White, outlined, Iris shadow. Press it and it sinks.
+
+![Buttons: light, dark, use and don't use](UI/images/ui-buttons.png)
+
+| Use | Don't use |
+|---|---|
+| Iris shadow on every button that takes an action | Iris or black as the fill |
+| A bolder label on the primary one | A shadow on a disabled button |
+| A verb that says what happens: Approve plan | Vague labels like Submit or OK |
+| One primary per screen area | Pill shaped buttons |
+
+| Spec | Value |
+|---|---|
+| Height | 40px |
+| Corners | 6px |
+| Shadow | 3px 3px 0 Iris |
+| Label | Inter 600, primary 700 |
+
+| Type | Use | Shadow | When selected |
+|---|---|---|---|
+| Primary | The main action, like "Sign and start" | Iris | Not used |
+| Secondary | Other actions, like "Connect X" | Iris | Not used |
+| Icon button | An action shown as an icon, like add | Iris | Not used |
+| Nav item | Moving between pages | None | Outline and black shadow |
+| Toggle chip | Turning a filter or option on and off | None | Outline and tint |
 
 | Part | Light | Dark |
 |---|---|---|
-| Height | 40px, chips 32px | Same |
 | Padding | 16px sides, nav and chips 12px, icon buttons 40 × 40 | Same |
-| Corners | 6px radius | Same |
-| Border | 1px black | 1px white at 45%, 70% on hover and selected |
-| Background | White | #0E0E0E |
-| Shadow | 3px 3px 0, Iris #FF51FF, no blur | Same |
+| Height | 40px, chips 32px | Same |
+| Line | 1px black | 1px white at 45%, 70% on hover and selected |
+| Fill | White | #0E0E0E |
 | Label | Inter 14px, 600. Primary 700. Chips 13px, 500 | Same |
-| Hover | #F2F2F2 tint | #1A1A1A tint |
+| Pointer on it | #F2F2F2 tint | #1A1A1A tint |
 | Pressed | Moves 3px down and right, shadow gone, #E6E6E6 | Same move, #262626 |
-| Disabled | 35% opacity, no shadow | Same |
+| Not available | 35% opacity, no shadow | Same |
 
-#### Rules
+<details>
+<summary><b>Every state</b> (4)</summary>
 
-- Only buttons that take an action get the Iris shadow.
-- Nav items and chips never get the shadow.
-- Primary and secondary look the same. Primary has a bolder label.
-- Pressing sinks the button into its shadow.
-- Disabled buttons drop the shadow.
+![Buttons, every state in light and dark](UI/images/ui-buttons-states.png)
+
+| State | When | Line | Fill | Shadow |
+|---|---|---|---|---|
+| Resting | Ready to press | Outline | White, black in dark | Iris |
+| Pointer on it | The mouse is over it | Outline | Light tint | Iris |
+| Pressed | The mouse or finger is down | Outline | Darker tint | Gone, sinks 3px |
+| Not available | Something is missing first | 35% | 35% | None |
+
+</details>
+
+##### Buttons in use
+
+Every button has an icon for what it does. Small actions are underlined words.
+
+![Buttons in use: light, dark, use and don't use](UI/images/ui-btnuse.png)
+
+| Use | Don't use |
+|---|---|
+| Icon first, then the word | 4 or more buttons in a row |
+| Arrow after the word when it moves you forward | 2 primary buttons side by side |
+| Underlined words for Edit, Details, Cancel, Go back | An icon with no word |
+| Name what gets deleted, then confirm it | Red or Iris for delete |
+
+| Spec | Value |
+|---|---|
+| Icon | 16px, 8px gap |
+| Inside a card | 12px, light, 1px underline |
+| Way out | 13px, 1px underline |
+| Tab key | 2px line |
+
+<details>
+<summary><b>Every state</b> (7)</summary>
+
+![Buttons in use, every state in light and dark](UI/images/ui-btnuse-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Ready | You can press it | Outline | White, black in dark | Iris shadow |
+| Working | You pressed it, Cuso is on it | 35% | 35% | Icon spins, label changes |
+| Approved | The button goes, this takes its place | Outline | White, black in dark | Iris circle, white check |
+| Deleting | It removes something | Outline | White, black in dark | Iris, named and confirmed |
+| Small action | Inside a card | 1px underline | - | Small and light |
+| Small action, pointer on it | The mouse is over it | 1px underline | - | Full black |
+| Tab key on it | You got here with the keyboard | 2px instead of 1px | White, black in dark | Iris stays |
+
+</details>
+
+##### Text links
+
+Underlined, same color as the text. They take you somewhere or show a source.
+
+![Text links: light, dark, use and don't use](UI/images/ui-links.png)
+
+| Use | Don't use |
+|---|---|
+| Going to another page | Actions that change something |
+| Sources and small print | Iris links |
+| 1px underline | Click here as the words |
+
+<details>
+<summary><b>Every state</b> (2)</summary>
+
+![Text links, every state in light and dark](UI/images/ui-links-states.png)
+
+| State | When | Line |
+|---|---|---|
+| Resting | Part of a line of text | 1px underline |
+| Pointer on it | The mouse is over it | 2px underline |
+
+</details>
+
+#### 3.14.3 Picking and moving
+
+##### Side menu
+
+The page you are on gets the black shadow. No Iris here.
+
+![Side menu: light, dark, use and don't use](UI/images/ui-nav.png)
+
+| Use | Don't use |
+|---|---|
+| Icon and word together | Iris shadow or Iris fill on the current page |
+| One current item | Icons with no words |
+| 40px tall rows | More than 10 items |
+
+<details>
+<summary><b>Every state</b> (4)</summary>
+
+![Side menu, every state in light and dark](UI/images/ui-nav-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Resting | A page you aren't on | None | None | None |
+| Pointer on it | The mouse is over it | None | Light tint | None |
+| Pressed | The mouse or finger is down | None | Darker tint | Moves 1px |
+| Current page | You are on this page | Outline | White, black in dark | Black, white in dark |
+
+</details>
+
+##### Steps
+
+Where you are in setup. Done gets a check, now gets picked, next stays light.
+
+![Steps: light, dark, use and don't use](UI/images/ui-steps.png)
+
+| Use | Don't use |
+|---|---|
+| 3 to 5 steps | Iris fill on the current step |
+| A check on finished steps | Steps you can press that look like buttons |
+| One word per step | More than 5 steps |
+
+<details>
+<summary><b>Every state</b> (3)</summary>
+
+![Steps, every state in light and dark](UI/images/ui-steps-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Done | You finished it | Outline | None | Gets a check |
+| Current | You are doing it now | Outline | White, black in dark | Black shadow, bold |
+| Next | You haven't reached it | Hairline | None | Grey text |
+
+</details>
+
+##### Tabs
+
+Switch the view inside one page.
+
+![Tabs: light, dark, use and don't use](UI/images/ui-tabs.png)
+
+| Use | Don't use |
+|---|---|
+| 2 to 5 short labels | Tabs that jump to another page |
+| Same kind of content in each | Boxes around each tab |
+| Black underline on the current one | Iris underline |
+
+<details>
+<summary><b>Every state</b> (3)</summary>
+
+![Tabs, every state in light and dark](UI/images/ui-tabs-states.png)
+
+| State | When | Line | Also |
+|---|---|---|---|
+| Resting | A view you aren't looking at | None | Grey text |
+| Pointer on it | The mouse is over Month | None | Full strength text |
+| Current | You are looking at Month | 2px underline | Bold text |
+
+</details>
+
+##### Chips
+
+Pick a pace, a filter or a channel.
+
+![Chips: light, dark, use and don't use](UI/images/ui-chips.png)
+
+| Use | Don't use |
+|---|---|
+| Filters and short choices | Iris shadow |
+| Outline and tint when picked | Long sentences |
+| 2 to 6 in a row | Chips for yes or no, use a switch |
+
+<details>
+<summary><b>Every state</b> (5)</summary>
+
+![Chips, every state in light and dark](UI/images/ui-chips-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Resting | You could pick it | Hairline | White, black in dark | None |
+| Pointer on it | The mouse is over it | Hairline | Light tint | None |
+| Pressed | The mouse or finger is down | Hairline | Darker tint | Moves 1px |
+| Picked | It's your choice | Outline | Light tint | Bolder |
+| Not available | Your plan doesn't have it | 35% | 35% | None |
+
+</details>
+
+##### Checkbox, radio and switch
+
+Checkbox for many, radio for one, switch for on and off right away.
+
+![Checkbox, radio and switch: light, dark, use and don't use](UI/images/ui-choice.png)
+
+| Use | Don't use |
+|---|---|
+| The whole row is clickable | A switch that needs a Save button |
+| Square corners on checkboxes and switches | Radio with one option |
+| Words that read true when it is on | Double negatives like Turn off no posts |
+
+| Spec | Value |
+|---|---|
+| Checkbox | 18px, 4px corners |
+| Switch | 36 by 20px, 6px corners |
+| Touch area | At least 40px on phones |
+
+<details>
+<summary><b>Every state</b> (4)</summary>
+
+![Checkbox, radio and switch, every state in light and dark](UI/images/ui-choice-states.png)
+
+| State | When | Line | Fill |
+|---|---|---|---|
+| Off | You haven't picked it | Field line | White, black in dark |
+| Pointer on it | The mouse is over the row | Outline | White, black in dark |
+| On | You picked it | Outline | Light tint, plus the mark |
+| Locked | It can't be changed | 35% | 35% |
+
+</details>
+
+##### Dropdowns
+
+One box. It grows down to show the choices.
+
+![Dropdowns: light, dark, use and don't use](UI/images/ui-menu.png)
+
+| Use | Don't use |
+|---|---|
+| 5 or more choices | A second box floating under the first |
+| One box, with a hairline under the top row | 2 choices, use chips |
+| Rolling over highlights, nothing else | Menus inside menus |
+| Delete last, under its own line | A soft shadow |
+| Icons in action menus only | Checks or X marks that appear when you roll over |
+
+<details>
+<summary><b>Every state</b> (5)</summary>
+
+![Dropdowns, every state in light and dark](UI/images/ui-menu-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Closed | Waiting for you to open it | Field line | White, black in dark | Arrow down |
+| Pointer on it | The mouse is over it | Outline | White, black in dark | Arrow down |
+| Open | You opened it | Outline around all of it | White, black in dark | Arrow up |
+| Pointer on a row | The mouse is over YouTube | None | Light tint | Nothing else |
+| Picked row | LinkedIn is your choice | None | None | Bold word |
+
+</details>
+
+#### 3.14.4 Input
+
+##### Text fields
+
+Label on top, 1px line, one short hint.
+
+![Text fields: light, dark, use and don't use](UI/images/ui-fields.png)
+
+| Use | Don't use |
+|---|---|
+| A label that stays visible | The placeholder as the label |
+| Examples in the placeholder | Iris around the field |
+| An error that says how to fix it | Errors like Invalid input |
+
+| Spec | Value |
+|---|---|
+| Height | 40px |
+| Line | 1px, 2px while typing |
+| Corners | 6px |
+
+<details>
+<summary><b>Every state</b> (7)</summary>
+
+![Text fields, every state in light and dark](UI/images/ui-fields-states.png)
+
+| State | When | Line | Fill |
+|---|---|---|---|
+| Empty | Nothing typed yet | Field line, grey | White, black in dark |
+| Optional | They can skip it | Hairline | White, black in dark |
+| Pointer on it | The mouse is over it | Outline | White, black in dark |
+| Typing | The cursor is in it | 2px | White, black in dark |
+| Filled | You moved on | Field line, grey | White, black in dark |
+| Problem | It can't be read | Red, icon and words | White, black in dark |
+| Locked | Set somewhere else | 35% | 35% |
+
+</details>
+
+##### Field with a button
+
+The first thing people do: hand over their website.
+
+![Field with a button: light, dark, use and don't use](UI/images/ui-ask.png)
+
+| Use | Don't use |
+|---|---|
+| Button right of the field, under it on phones | The button inside the field |
+| Both 40px tall | 2 fields before the first result |
+| One line of help below |  |
+
+<details>
+<summary><b>Every state</b> (4)</summary>
+
+![Field with a button, every state in light and dark](UI/images/ui-ask-states.png)
+
+| State | When | Line | Fill | Shadow |
+|---|---|---|---|---|
+| Empty | You just landed | Field line | White, black in dark | Iris on the button |
+| Typing | The cursor is in the field | 2px | White, black in dark | Iris on the button |
+| Reading | You pressed Start | 35% | 35% | None |
+| Problem | The site didn't open | Red | White, black in dark | Iris on the button |
+
+</details>
+
+##### Quick questions
+
+Cuso asks one thing at a time. Tick the answers, then Next.
+
+![Quick questions: light, dark, use and don't use](UI/images/ui-quick.png)
+
+| Use | Don't use |
+|---|---|
+| Checkboxes for the answers | A row of buttons as answers |
+| One question at a time | A long form |
+| Always offer Not sure | Asking for what is already on the site |
+
+<details>
+<summary><b>Every state</b> (3)</summary>
+
+![Quick questions, every state in light and dark](UI/images/ui-quick-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Asking | Nothing ticked yet | Outline | White, black in dark | Next is off |
+| Answering | You ticked one | Outline | White, black in dark | Iris on Next |
+| Answered | You pressed Next | Hairline | White, black in dark | None |
+
+</details>
+
+#### 3.14.5 Containers
+
+##### Cards
+
+A bold title, one line, one quiet line. Details opens the rest.
+
+![Cards: light, dark, use and don't use](UI/images/ui-cards.png)
+
+| Use | Don't use |
+|---|---|
+| Title bold, top left | A card inside a card inside a card |
+| Details small and light, top right | Full buttons or bold actions in a small card |
+| Two short lines at most | Colored card backgrounds |
+| The source lives inside Details | Huge numbers |
+| Black shadow only on the open one | A box inside a box, tags included |
+
+| Spec | Value |
+|---|---|
+| Title | Inter 600, 15px |
+| Line | Inter 400, 14px |
+| Quiet line, Details | 12px and 13px, muted |
+| Inside | 16px |
+
+<details>
+<summary><b>Every state</b> (6)</summary>
+
+![Cards, every state in light and dark](UI/images/ui-cards-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Resting | Filled in and closed | Outline | White, black in dark | None |
+| Pointer on it | The mouse is over the card | No change | No change | Details goes full black |
+| Open now | Its details are in the side panel | Outline | White, black in dark | Black on the card |
+| Needs you | Cuso isn't sure | Outline | White, black in dark | Yellow circle, no box |
+| Loading | Cuso is still reading | Dashed, grey | Grey bars | None |
+| Empty | Nothing found | Dashed, grey | White, black in dark | None, Add is underlined |
+
+</details>
+
+##### Side panel
+
+Details open beside the page, so the cards stay in view.
+
+![Side panel: light, dark, use and don't use](UI/images/ui-panel.png)
+
+| Use | Don't use |
+|---|---|
+| Title, Hide details, then the rest | A panel on top of a panel |
+| Edit next to the thing it edits | Covering the whole page on desktop |
+| A source link and a way to correct Cuso | Hiding the source |
+
+| Spec | Value |
+|---|---|
+| Width | 320 to 400px |
+| Phone | Full screen, Back on top |
+
+<details>
+<summary><b>Every state</b> (4)</summary>
+
+![Side panel, every state in light and dark](UI/images/ui-panel-states.png)
+
+| State | When | Line | Also |
+|---|---|---|---|
+| Reading | You opened a card | Hairline between items | None, Edit is underlined |
+| Editing | You pressed Edit | 2px on the field | Iris on Save |
+| Saved | You pressed Save | Hairline | None |
+| Phone | It fills the screen | None | Back, top left |
+
+</details>
+
+##### Pop up
+
+Only for a yes or no that cannot be missed.
+
+![Pop up: light, dark, use and don't use](UI/images/ui-modal.png)
+
+| Use | Don't use |
+|---|---|
+| Say what happens, with the number | Pop ups on page load |
+| Name the button after the action | Long forms |
+| One button to go ahead, one underlined way out | Are you sure? with Yes and No |
+
+<details>
+<summary><b>Every state</b> (2)</summary>
+
+![Pop up, every state in light and dark](UI/images/ui-modal-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Asking | Before something big | Outline | White, black in dark | Iris on Approve only |
+| Working | You pressed Approve | Outline | White, black in dark | None |
+
+</details>
+
+##### Tables and lists
+
+Hairlines between rows. No boxes around cells.
+
+![Tables and lists: light, dark, use and don't use](UI/images/ui-table.png)
+
+| Use | Don't use |
+|---|---|
+| Words left, numbers right | Striped rows |
+| Hairline rows | Lines between columns |
+| Scroll sideways on phones | Centered numbers |
+
+<details>
+<summary><b>Every state</b> (3)</summary>
+
+![Tables and lists, every state in light and dark](UI/images/ui-table-states.png)
+
+| State | When | Line | Fill |
+|---|---|---|---|
+| Resting | A row in the list | Hairline above | None |
+| Pointer on it | The mouse is over the row | Hairline above | Light tint |
+| Needs you | It waits for your yes | Outline on the tag | None |
+
+</details>
+
+##### Calendar
+
+One outline around the week, hairlines between days.
+
+![Calendar: light, dark, use and don't use](UI/images/ui-cal.png)
+
+| Use | Don't use |
+|---|---|
+| Channel and time on each post | A color per channel |
+| The word Nothing on quiet days | Dark lines between days |
+| Today gets a light Iris tint, grey in dark mode | More than 3 posts showing in a day |
+
+<details>
+<summary><b>Every state</b> (6)</summary>
+
+![Calendar, every state in light and dark](UI/images/ui-cal-states.png)
+
+| State | When | Line | Fill | Shadow |
+|---|---|---|---|---|
+| Draft | Cuso is still writing it | Dashed, grey | White, black in dark | None |
+| Needs you | It waits for your yes | Outline | White, black in dark | None |
+| Scheduled | You approved it | Hairline | White, black in dark | None |
+| Posted | It's live | Hairline | Light tint | None |
+| Open now | Its details are in the panel | Outline | White, black in dark | Black |
+| Today | The current day | Hairline between days | Iris tint, grey in dark | None |
+
+</details>
+
+#### 3.14.6 Feedback
+
+##### Status and tags
+
+A word first. The dot only helps.
+
+![Status and tags: light, dark, use and don't use](UI/images/ui-status.png)
+
+| Use | Don't use |
+|---|---|
+| 1 or 2 words | A dot with no word |
+| Green dot for good, yellow circle for needs you | Tags with a colored fill |
+| Outline on the one that needs you, no box when it sits in a card | Tags you can press, use chips |
+
+<details>
+<summary><b>Every state</b> (4)</summary>
+
+![Status and tags, every state in light and dark](UI/images/ui-status-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| On schedule | All is going to plan | Hairline | None | Green dot |
+| Needs you | Cuso waits for you | Outline | None | Yellow circle |
+| Draft | Cuso is still working | Hairline | None | Open dot |
+| Posted | It's live | Hairline | None | Check |
+
+</details>
+
+##### Messages
+
+Say what happened and what to do next.
+
+![Messages: light, dark, use and don't use](UI/images/ui-toast.png)
+
+| Use | Don't use |
+|---|---|
+| Plain words, one line | Oops or sorry |
+| An underlined action when they can fix it | Error codes |
+| Problems stay until fixed | Messages that vanish before you can read them |
+
+<details>
+<summary><b>Every state</b> (4)</summary>
+
+![Messages, every state in light and dark](UI/images/ui-toast-states.png)
+
+| State | When | Line | Also |
+|---|---|---|---|
+| Good news | Something worked | Outline | Iris circle and white check for approved, green for the rest |
+| For your information | Nothing to do | Hairline | Info icon |
+| Warning | It works, but not for long | Yellow | Yellow triangle |
+| Wrong | It stopped, you can fix it | Red | Red triangle and title, stays until fixed |
+
+</details>
+
+##### Notifications
+
+One place for everything that needs you, newest problem first.
+
+![Notifications: light, dark, use and don't use](UI/images/ui-notif.png)
+
+| Use | Don't use |
+|---|---|
+| Red is wrong, yellow needs you, Iris is approved, green is good | The same thing in 3 places |
+| One thing to do per row | Rows with nothing to do or know |
+| Bold until you have read it | A number for old news |
+| A number only when something is new |  |
+
+| Spec | Value |
+|---|---|
+| Dot | 8px, filled |
+| Number | 18px circle, 1px Iris line, Iris number |
+
+<details>
+<summary><b>Every state</b> (5)</summary>
+
+![Notifications, every state in light and dark](UI/images/ui-notif-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| New | You haven't read it | Hairline below | None | Bold title |
+| Read | You opened it | Hairline below | None | Normal weight |
+| Pointer on it | The mouse is over the row | Hairline below | Light tint | None |
+| In the menu | 3 are new | None | None | Iris number, Iris line |
+| All done | Nothing new | Dashed, grey | White, black in dark | None |
+
+</details>
+
+##### Loading and progress
+
+Show what Cuso is doing, with real steps.
+
+![Loading and progress: light, dark, use and don't use](UI/images/ui-load.png)
+
+| Use | Don't use |
+|---|---|
+| Real counts: 3 of 5 | Fake percentages |
+| Dashed boxes where results will land | A thick bar, or a bar in any other color |
+| Show each result when it is ready | A spinner alone for more than 2 seconds |
+
+| Spec | Value |
+|---|---|
+| Bar | 6px tall, 1px line |
+
+<details>
+<summary><b>Every state</b> (3)</summary>
+
+![Loading and progress, every state in light and dark](UI/images/ui-load-states.png)
+
+| State | When | Line | Fill |
+|---|---|---|---|
+| Waiting | Cuso hasn't started it | Dashed, grey | White, black in dark |
+| Working | Cuso is on it now | Outline on the bar | Iris fills up |
+| Done | The result is in | Outline | White, black in dark |
+
+</details>
+
+##### Empty and lost
+
+Cuso, one line and one button.
+
+![Empty and lost: light, dark, use and don't use](UI/images/ui-empty.png)
+
+| Use | Don't use |
+|---|---|
+| Say what will show up here | A blank box |
+| One action | Jokes when something broke |
+| A pose that fits | 2 Cusos |
+
+##### Tooltips
+
+A few words that appear when you point at a button, or reach it with the Tab key.
+
+![Tooltips: light, dark, use and don't use](UI/images/ui-tip.png)
+
+| Use | Don't use |
+|---|---|
+| Any button that does more than one thing | Dots or 3 lines with no word |
+| Under 8 words | Anything people need to finish the task |
+| Same outline as a card | Links inside |
+
+<details>
+<summary><b>Every state</b> (3)</summary>
+
+![Tooltips, every state in light and dark](UI/images/ui-tip-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Hidden | You aren't on the button | - | - | Only the button shows |
+| Showing | Pointer on it, or Tab key | Outline | White, black in dark | No shadow |
+| Pressed | The choices open, the hint goes | Outline | White, black in dark | No shadow |
+
+</details>
+
+#### 3.14.7 Cuso and results
+
+##### Chat with Cuso
+
+Cuso left with his face, you right. Hairline for him, tint for you.
+
+![Chat with Cuso: light, dark, use and don't use](UI/images/ui-chat.png)
+
+| Use | Don't use |
+|---|---|
+| Short messages | Iris bubbles |
+| Whole Cuso in the header, his face beside each message | Typing dots for more than a few seconds |
+| One question per message | Walls of text |
+|  | The whole body inside a message |
+
+<details>
+<summary><b>Every state</b> (5)</summary>
+
+![Chat with Cuso, every state in light and dark](UI/images/ui-chat-states.png)
+
+| State | When | Line | Fill | Also |
+|---|---|---|---|---|
+| Header | The top of the chat | Hairline below | None | Whole Cuso, 64px, no box |
+| Cuso talking | He answers or asks | Hairline | White, black in dark | - |
+| You talking | Your message | None | Light tint | - |
+| Cuso working | He needs more than 2 seconds | Dashed, grey | White, black in dark | - |
+| You typing | The cursor is in the field | 2px | White, black in dark | Iris on send |
+
+</details>
+
+##### Post to approve
+
+The post, why Cuso made it, and the decision.
+
+![Post to approve: light, dark, use and don't use](UI/images/ui-review.png)
+
+| Use | Don't use |
+|---|---|
+| Show the channel and time | Approve all with no preview |
+| One line on why | Scores or grades with no data |
+| Approve with its check, Edit underlined top right |  |
+
+<details>
+<summary><b>Every state</b> (4)</summary>
+
+![Post to approve, every state in light and dark](UI/images/ui-review-states.png)
+
+| State | When | Line | Fill | Shadow |
+|---|---|---|---|---|
+| Needs you | Cuso finished a draft | Outline | White, black in dark | Iris on Approve only |
+| Editing | You pressed Edit | 2px on the text | White, black in dark | Iris on Save |
+| Approved | You said yes | Hairline | White, black in dark | None |
+| Posted | It's live | Hairline | White, black in dark | None |
+
+</details>
+
+##### Charts
+
+Skinny bars, like the loading bar. The one that matters is Iris.
+
+![Charts: light, dark, use and don't use](UI/images/ui-chart.png)
+
+| Use | Don't use |
+|---|---|
+| Title says the finding | More than one Iris bar, or other colors |
+| One Iris bar | 3D or gradient fills |
+| Labels on the chart | Grids behind the bars |
+
+| Spec | Value |
+|---|---|
+| Bar | 6px wide, 1px line, round ends |
+| Gap | 8px |
+
+#### 3.14.8 Final overview
+
+##### Brand screen
+
+Cards on the left, the open one explained on the right.
+
+![Brand screen, light](UI/images/ui-screen-light.png)
+
+![Brand screen, dark](UI/images/ui-screen-dark.png)
+
+| Use | Don't use |
+|---|---|
+| Details always top right, small and light | A button where a word does the job |
+| Hide details on the open panel | An X nobody can explain |
+| Whole Cuso on the page | Values bigger than 16px |
+
+##### Today, the dashboard
+
+Every part on one page: Needs you, calendar, cards, chart, chat.
+
+![Today, the dashboard, light](UI/images/ui-today-light.png)
+
+![Today, the dashboard, dark](UI/images/ui-today-dark.png)
+
+| Use | Don't use |
+|---|---|
+| Whole Cuso up top and in the chat header | A box inside a box |
+| Everything to approve is in one Needs you section | Trays inside cards |
+| One Approve per post | More than one Iris bar |
+| One small box for what is urgent, the rest in Notifications | A list of notifications on Today |
+
+##### Settings
+
+Picking Cuso's face, fields, the one box dropdown, switches.
+
+![Settings, light](UI/images/ui-settings-light.png)
+
+![Settings, dark](UI/images/ui-settings-dark.png)
+
+| Use | Don't use |
+|---|---|
+| No tray on a form | 2 boxes when a dropdown opens |
+| Optional fields get the hairline | Buttons for small choices |
 
 ---
 
@@ -960,7 +1970,6 @@ Work that is underway and not final. Do not treat any of it as locked. When an i
 | Social media templates | First draft in progress: a 4:5 feed post for the Cuso launch. Format sizes, grid, and logo placement still to set (Section 1.11.3). Not in this repo yet | All | Working |
 | Social post examples | One example per brand once the templates are set | All | TBD |
 | Other templates | Flier (print), slide decks, email signatures, email and newsletter layouts, website page layouts, event and booth materials (Section 1.11.3). Build order is Open | All | TBD |
-| CMO.XYZ UI/UX rules | CMO.XYZ's UI will be different from Masumi and Sokosumi. Its own rules still to write (Section 3) | CMO.XYZ | Open |
 | Voice and tone | Masumi and Sokosumi voice is still to write (Section 1.11.5) | Masumi, Sokosumi | TBD |
 
 ---
@@ -987,7 +1996,7 @@ Work that is underway and not final. Do not treat any of it as locked. When an i
 | 16 | Asset location and named owner | Governance | Open |
 | 17 | Wordmarks for Masumi Standard and Masumi Agent Wallet, if needed (Sokosumi and Marketing OS wordmarks are done) | All brands | Open |
 | 18 | CMO.XYZ logo clear space and minimum width: confirm the proposed values | Section 3 | Approved 2026-11-24 |
-| 19 | CMO.XYZ UI/UX rules. Its UI will differ from Section 1.10, so layout, shapes, components, and tokens need their own rules | Section 3 | Open |
+| 19 | CMO.XYZ UI/UX rules (Section 3.14) | Section 3 | Approved 2026-12-01 |
 
 ---
 
@@ -1058,6 +2067,10 @@ Screenshots of `sources/cmo-xyz-brand-guide.html`, one per guide section. Re-cap
 | `UI/cmo-xyz-buttons.css` | CMO.XYZ button styles, light and dark | 3.14 |
 | `UI/cmo-xyz-buttons.html` | Live demo of every button and state | 3.14 |
 | `UI/cmo-xyz-buttons-and-states.png` | Image of the demo | 3.14 |
+| `UI/cmo-xyz-ui.css` | Styles for every other UI part, light and dark. Load it after the buttons | 3.14 |
+| `UI/cmo-xyz-ui-guide.html` | The visual guide, one web page with every part live | 3.14 |
+| `UI/cmo-xyz-ui-guide-preview.png` | Preview of the visual guide | 3.14 |
+| `UI/images/` | Images of every part and state. Re-capture them when the guide changes | 3.14 |
 
 ### Editable sources (`sources/`)
 
