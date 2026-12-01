@@ -686,9 +686,9 @@ See Section 1.9. Gradients use the shared Masumi palette.
 ## 3. CMO.XYZ
 
 > [!TIP]
-> **See the visual brand guide:** [`sources/cmo-xyz-brand-guide.html`](sources/cmo-xyz-brand-guide.html). Download it and open it in a browser to see every logo, colour, typeface, mascot pose, rule and UI state on one page.
+> **See the visual brand guide:** [CMO.XYZ brand guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html). Every logo, colour, typeface, mascot pose and rule on one page. For the UI, see the [CMO.XYZ UI guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html).
 >
-> [![CMO.XYZ brand guide preview](sources/cmo-xyz-brand-guide-preview.png)](sources/cmo-xyz-brand-guide.html)
+> [![CMO.XYZ brand guide preview](sources/cmo-xyz-brand-guide-preview.png)](https://masumi-network.github.io/Masumi-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html)
 >
 > The images in this section are screenshots of that guide. The text and tables next to them are the source of truth.
 
@@ -702,7 +702,7 @@ The brand feels plain, direct, and grounded in data. Confidence comes from doing
 
 CMO.XYZ is separate from the Masumi family. It is getting its own branding and logos, so this section is its own source of truth.
 
-- **Visual guide:** `sources/cmo-xyz-brand-guide.html` shows the approved logos, colour, type, mascot and usage rules.
+- **Visual guide:** the [CMO.XYZ brand guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html) shows the approved logos, colour, type, mascot and usage rules.
 - **Personality:** playful, smart, friendly.
 - **Palette:** white, black and Iris Flower `#FF51FF`, in a white-led 60 / 30 / 10 balance.
 - **Typefaces:** Dela Gothic One for headlines, PP Mori for body text. Product UI uses Inter (Section 3.14).
@@ -897,9 +897,9 @@ CMO.XYZ has no set graphic language. It follows Section 1.9: gradients and UI or
 Every CMO.XYZ screen follows these rules. They were approved piece by piece and replace Section 1.10 for CMO.XYZ. The text and tables are the source of truth, the images show them.
 
 > [!TIP]
-> **See the visual guide:** [`UI/cmo-xyz-ui-guide.html`](UI/cmo-xyz-ui-guide.html). Download it and open it in a browser. It is one web page with every part, live, in light and dark.
+> **See the visual guide:** [CMO.XYZ UI guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html). It is one web page with every part, live, in light and dark.
 >
-> [![CMO.XYZ UI guide preview](UI/cmo-xyz-ui-guide-preview.png)](UI/cmo-xyz-ui-guide.html)
+> [![CMO.XYZ UI guide preview](UI/cmo-xyz-ui-guide-preview.png)](https://masumi-network.github.io/Masumi-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html)
 
 **To build with it:** load `UI/cmo-xyz-buttons.css` first, then `UI/cmo-xyz-ui.css`. Put `.cmo-light` or `.cmo-dark` on a parent to pick the theme.
 
