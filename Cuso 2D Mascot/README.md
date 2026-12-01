@@ -5,6 +5,7 @@ The approved 2D Cuso character for CMO.XYZ. Every file comes as an SVG and a tra
 ## Folders
 
 - `poses/<pose>/svg/` and `poses/<pose>/png/`: walking, pointing, friendly, thinking, researching, idea, watching, angry, confused, correct
+- `sticker/`: all 10 poses with the white outline, as transparent PNGs
 
 ## Variations
 
