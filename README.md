@@ -2,6 +2,15 @@
 
 Brand and UI/UX source of truth for Masumi, Sokosumi (Marketing OS) and CMO.XYZ.
 
+## How this repo is written
+
+- **The markdown is the source of truth.** Every rule, value and example in the guide is written out as text and tables in `Masumi Family design.md`: hex codes, sizes, file names, do's and don'ts. People and agents can read all of it without opening an image.
+- **Images only illustrate.** Screenshots, slides and website visuals sit next to the text so anyone browsing GitHub can see what it looks like. They never replace the text, and nothing is stated only in an image.
+- **PNG and SVG files are the assets.** The files in `logos/`, `Cuso 2D Mascot/` and `Socials/` are what you download and use.
+- **When you add something,** write it in markdown first, then add the image under it.
+
+## What's in it
+
 - `Masumi Family design.md`: the guide. Open it next to the image folders so the images show.
 - `logos/`: wordmarks and symbol, one folder per brand, plus partner logos.
 - `Masumi Family Brand Guide Slides/`: all brand slides as images: Agentic family, logo clearspace, spacing, partnerships, color palette and typography.

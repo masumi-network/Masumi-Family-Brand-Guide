@@ -784,8 +784,15 @@ These rules come from the Logo Lineup and Logo Rules reviews. Use each logo only
 - Every approved file also has a transparent PNG, 3000 px wide, in `logos/cmo-xyz/PNG/`. Cut-out areas are see-through, so place each file on its approved background.
 - The filled and inverted versions have one file per background. Use the file named for the background it sits on.
 - The outline around Cuso is only for stickers, approved background images, the framed panel logos and the knockout block logos. On black, use the inverted, white versions (`cmo-xyz-lockup-stacked-text-inverted-white-on-black.svg`, `cmo-xyz-lockup-mascot-top-inverted-white-on-black.svg`), which have no outline.
-- **Clear space (Approved):** 1x on every side, where x is the cap height of the C in the lockup's wordmark.
-- **Minimum width (Approved):** mascot on top 120 px or 30 mm, mascot to the side (stacked, for horizontal spaces) 150 px or 40 mm, wordmark 80 px or 20 mm, monogram 24 px or 8 mm.
+- **Clear space (Approved):** keep 1x clear on every side, where x is the cap height of the C in the lockup's wordmark. Text, other logos and the edge of the layout stay outside it.
+- **Minimum width (Approved):**
+
+| Asset | Screen | Print |
+|---|---|---|
+| Mascot on top | 120 px | 30 mm |
+| Mascot to the side (stacked), for horizontal spaces | 150 px | 40 mm |
+| Wordmark | 80 px | 20 mm |
+| Monogram | 24 px | 8 mm |
 
 ![Clear space of 1x around the lockup, and minimum widths for each logo](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-clear-space.png)
 
@@ -854,9 +861,20 @@ Application specs for the website, the app, and the print flier are TBD (Section
 
 ### 3.9 Typography
 
-![Typography: Dela Gothic One for headlines, PP Mori for body, and the type scale](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-type.png)
-
 Headlines use Dela Gothic One. Body text uses PP Mori. Product UI uses Inter (Section 3.14). Use sentence case. PP Mori is a licensed font, so its files are not stored in this repo.
+
+- **Dela Gothic One, headlines.** Keep it to short lines, since it gets heavy fast. Example: "Your marketing, handled."
+- **PP Mori, body text.** Use sentence case. Example: "Built from your domain, your data and your goals."
+
+| Style | Font | Size / line height (px) |
+|---|---|---|
+| Display | Dela Gothic One | 64 / 68 |
+| Heading | Dela Gothic One | 40 / 44 |
+| Subheading | Dela Gothic One | 24 / 30 |
+| Body | PP Mori | 16 / 24 |
+| Small | PP Mori | 13 / 18 |
+
+![Typography: Dela Gothic One for headlines, PP Mori for body, and the type scale](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-type.png)
 
 ### 3.10 Color
 
@@ -865,11 +883,42 @@ CMO.XYZ brand work uses white `#FFFFFF`, black `#000000` and Iris Flower `#FF51F
 - Green, yellow and red are not brand colors. In the UI, green is good, yellow is a warning or needs you, and red is wrong (Section 3.14).
 - CMO.XYZ leans on white surfaces, so it feels open and friendly.
 
+| Name | Hex | Share |
+|---|---|---|
+| White | `#FFFFFF` | 60 |
+| Black | `#000000` | 30 |
+| Iris Flower | `#FF51FF` | 10 |
+
+- **Text on Iris:** always black (7.9:1 contrast). White on Iris is only 2.7:1, so keep it off text.
+
 ![Colour: white #FFFFFF, black #000000, Iris #FF51FF, and black text on Iris](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-colour.png)
 
 ### 3.11 Mascot and avatars
 
-**Approved 2D mascot (Locked).** SVGs and transparent PNGs are in `Cuso 2D Mascot/`: 10 full-body poses, each with its variations. Use approved poses only, and always show the full body. Head-only expressions are not used. No gloves. Never stretch or recolor the mascot.
+**Meet Cuso.** Cuso is the cursor, and it's the agent's name. Every customer's agent is called Cuso. Customers can't rename it.
+
+**Approved 2D mascot (Locked).** SVGs and transparent PNGs are in `Cuso 2D Mascot/`: 10 full-body poses, each with its variations.
+
+| Pose | What he's doing | Folder |
+|---|---|---|
+| Walking | Mid stride, fist forward | `Cuso 2D Mascot/poses/walking/` |
+| Pointing | Hand on hip, pointing to the side | `Cuso 2D Mascot/poses/pointing/` |
+| Friendly | Waving | `Cuso 2D Mascot/poses/friendly/` |
+| Thinking | Hand on chin, question mark | `Cuso 2D Mascot/poses/thinking/` |
+| Researching | Holding a magnifying glass | `Cuso 2D Mascot/poses/researching/` |
+| Idea | Finger up, light bulb | `Cuso 2D Mascot/poses/idea/` |
+| Watching | Hands on hips, keeping an eye on things | `Cuso 2D Mascot/poses/watching/` |
+| Angry | Fists clenched, steam puffs | `Cuso 2D Mascot/poses/angry/` |
+| Confused | Scratching his head, question marks | `Cuso 2D Mascot/poses/confused/` |
+| Correct | Holding up a check mark | `Cuso 2D Mascot/poses/correct/` |
+
+Each pose folder has `svg/` and `png/` files in 4 versions: default, ground shadow, white outline, and ground shadow with white outline. White outline versions of all 10 are also in `Cuso 2D Mascot/sticker/`.
+
+**Mascot rules**
+- Cuso never wears gloves.
+- Use approved poses only.
+- Always show the full body. Head-only versions are not used (in the product UI, his face is used as a profile picture, Section 3.14).
+- Never stretch or recolor Cuso.
 
 ![Mascot: Cuso and the 10 approved poses, with the mascot rules](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-mascot.png)
 
@@ -889,6 +938,13 @@ CMO.XYZ has no set graphic language. It follows Section 1.9: gradients and UI or
 - Don't build the newsletter. It is roadmap.
 
 **Logo do's and don'ts**
+
+| Do | Don't |
+|---|---|
+| Lead with the primary logo on white | Stretch it |
+| Use the monogram when space is tight | Rotate it |
+| On black, use the inverted, white version | Add a shadow |
+| Put the black version on Iris | Use the black version on black |
 
 ![Logo do and don't examples: lead with the primary, use the monogram when tight, no stretching, rotating, shadows or black on black](CMO.XYZ%20Brand%20Guide%20Images/cmo-xyz-guide-do-and-dont.png)
 
