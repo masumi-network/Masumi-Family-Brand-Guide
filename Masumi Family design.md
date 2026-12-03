@@ -1203,6 +1203,19 @@ Whole body with no box on pages. Just the face in messages and anywhere he needs
 | Space around it | About a fifth of the frame on each side |
 | Face corners | 6px square, or a circle |
 
+**Which pose for which moment**
+
+| Moment | Pose |
+|---|---|
+| Says hi | Friendly |
+| Reading | Researching |
+| Planning | Thinking |
+| Found something | Idea |
+| Done | Correct |
+| Needs you | Confused |
+
+**Faces to pick in settings.** 6 faces, each on an Iris square: Cool, Friendly, Excited, Curious, Worried and Fired up (the angry face). The picked face shows beside every message Cuso sends.
+
 <details>
 <summary><b>Every use</b> (5)</summary>
 
@@ -1967,6 +1980,12 @@ Skinny bars, like the loading bar. The one that matters is Iris.
 
 Cards on the left, the open one explained on the right.
 
+What's on it, top to bottom:
+- **Top bar:** CMO.XYZ wordmark left. Setup steps in the middle (1 Site, 2 Brand, 3 Plan, 4 Launch): done steps get a check, the current step gets the black shadow. The site address on the right with a green dot.
+- **Header:** whole Cuso (friendly), a Dela Gothic One headline ("Here's [site] as Cuso sees it"), one muted line ("Open any card to see the source or fix it"), and one primary button on the right ("Looks like us").
+- **Tray of cards:** a wide "Your promise" card with an Edit link and its source as an underlined link. Then 6 cards in a 3 by 2 grid: What you sell, Who buys, Your voice, Marketing today, Competitors, Profiles. Each has a title, a Details link top right, one bold line and one muted line. Last, a wide "What Cuso noticed" card with 3 numbered findings.
+- **Side panel:** the open card (here Who buys, which gets the black shadow) explained on the right in the same tray. Hide details top right, each item with its own Edit, the source link, and an optional "Tell Cuso what's off" field.
+
 ![Brand screen, light](UI/images/ui-screen-light.png)
 
 ![Brand screen, dark](UI/images/ui-screen-dark.png)
@@ -1980,6 +1999,12 @@ Cards on the left, the open one explained on the right.
 ##### Today, the dashboard
 
 Every part on one page: Needs you, calendar, cards, chart, chat.
+
+What's on it:
+- **Side menu:** wordmark, then Today (current, black shadow), Notifications with an Iris count, Cuso, Calendar, Results and Settings, each with an icon. The business picker (a dropdown) sits at the bottom.
+- **Header:** whole Cuso (idea), "Good morning, [name]" in Dela Gothic One, one line ("7 posts are ready for this week"), one small box with a red dot for what is urgent ("1 urgent task in your notifications", See it), and one primary button top right ("New post").
+- **Main column, in one tray:** Needs you (a yellow dot, each post with its channel and time, Edit and Skip links, and one Approve button). This week (filter chips All, X, LinkedIn, then a 4 day calendar with today tinted, items marked Needs you with a yellow dot). 3 small cards: Saves, Best day, Profiles. A bar chart of saves by day (thin round bars, the best day in Iris) and a loading card ("Cuso is reading 5 competitor sites", Iris bar, "3 of 5 sites read").
+- **Right column:** chat with Cuso (whole Cuso and "On it" with a green dot in the header, his face beside each message, your replies on grey on the right, a Message Cuso field with an arrow button). A Quick read card (2 of 5, progress segments, tick boxes, Next and Skip). What Cuso noticed.
 
 ![Today, the dashboard, light](UI/images/ui-today-light.png)
 
@@ -1995,6 +2020,15 @@ Every part on one page: Needs you, calendar, cards, chart, chat.
 ##### Settings
 
 Picking Cuso's face, fields, the one box dropdown, switches.
+
+What's on it:
+- **Headline** "Settings" in Dela Gothic One, then tabs: Business, Cuso (current, 2px underline), Plan.
+- **Cuso's face:** "Shows beside every message he sends." 6 face tiles (Cool, Friendly, Excited, Curious, Worried, Fired up). The picked one has an outline, a tint and a bold name.
+- **Fields:** "What should he call you?" and "Anything he should know, optional" side by side, labels above.
+- **Dropdown:** "Where should he ping you?" opens down inside one box: Email, Telegram, Slack.
+- **Chips:** "How often should he post?" Steady · 30, Active · 60 (picked), All-in · 90.
+- **Switches:** Post on weekends (on), Email me a recap (off).
+- **Footer:** a hairline, then Save (primary) and Cancel (underlined), and a "Saved. Cuso uses it from now on." message with a green check.
 
 ![Settings, light](UI/images/ui-settings-light.png)
 
