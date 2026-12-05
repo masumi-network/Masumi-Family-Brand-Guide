@@ -1,6 +1,6 @@
 # Masumi Family Brand Guide
 
-Brand and UI/UX source of truth for Masumi, Sokosumi (Marketing OS) and CMO.XYZ.
+Brand and UI/UX source of truth for Masumi, Sokosumi (Marketing OS), CMO.XYZ and Sumico, Inc.
 
 ## How this repo is written
 
@@ -18,5 +18,6 @@ Brand and UI/UX source of truth for Masumi, Sokosumi (Marketing OS) and CMO.XYZ.
 - `Cuso 2D Mascot/`: approved 2D Cuso poses, as SVGs and transparent PNGs.
 - `UI/`: the CMO.XYZ UI: CSS, images of every part and state, and `UI/cmo-xyz-ui-guide.html`, the visual guide. [Open the UI guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html).
 - `Socials/`: approved social assets, like the CMO.XYZ X banner and profile picture.
+- `Sumico/`: Sumico, Inc. logo and social media files, one folder per platform (Section 4 of the guide).
 - `sources/`: editable HTML sources for the slides.
 - `sources/cmo-xyz-brand-guide.html`: the visual CMO.XYZ brand guide. [Open the brand guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html).

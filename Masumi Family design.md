@@ -1,5 +1,5 @@
 ---
-description: Brand and UI/UX source of truth for Masumi, Sokosumi, and CMO.XYZ
+description: Brand and UI/UX source of truth for Masumi, Sokosumi, CMO.XYZ and Sumico, Inc.
 ---
 
 # Masumi family
@@ -16,7 +16,7 @@ description: Brand and UI/UX source of truth for Masumi, Sokosumi, and CMO.XYZ
 
 ## Overview
 
-This is the single source of truth for brand across **Masumi**, **Sokosumi**, and **CMO.XYZ**, and for UI/UX. Masumi and Sokosumi share one set of UI rules (Section 1.10). CMO.XYZ has its own (Section 3.14).
+This is the single source of truth for brand across **Masumi**, **Sokosumi**, **CMO.XYZ** and **Sumico, Inc.**, and for UI/UX. Masumi and Sokosumi share one set of UI rules (Section 1.10). CMO.XYZ has its own (Section 3.14).
 
 - Designers, developers, and the website team build from this file.
 - **Do not build against anything marked Open as final.**
@@ -26,6 +26,7 @@ This is the single source of truth for brand across **Masumi**, **Sokosumi**, an
 - **Masumi** is the payment layer and the backend that powers Sokosumi.
 - **Sokosumi** is the workplace OS and agent marketplace.
 - **CMO.XYZ** is an autonomous marketing agent that runs on top of Sokosumi and Masumi.
+- **Sumico, Inc.** has its own retro identity, a 1985 computer company on a CRT screen (Section 4).
 
 Masumi and Sokosumi share one brand system: one palette, one graphic language, and Inter. CMO.XYZ has its own branding and logos, so it has its own section (Section 3). All three use Iris Flower as the primary color. Masumi and Sokosumi share one set of UI/UX rules (Section 1.10), built on shadcn/ui, Tailwind, and Radix. CMO.XYZ has its own UI rules (Section 3.14), so Section 1.10 does not apply to it. CMO.XYZ uses Dela Gothic One and PP Mori (Section 3). CMO.XYZ is the only brand with a mascot and a named agent persona.
 
@@ -35,6 +36,7 @@ Masumi and Sokosumi share one brand system: one palette, one graphic language, a
 - **1. Masumi:** logo, color, typography, graphic language, UI/UX rules and extended guidelines. Sokosumi shares these.
 - **2. Sokosumi:** what is specific to Sokosumi. It follows the shared parts in Section 1.
 - **3. CMO.XYZ:** its own section, with its overview, brand identity, logo, mascot, UI and its own rules.
+- **4. Sumico, Inc.:** its own section, with its logo, profile mark, color and social media files.
 - **Governance, In process, Open decisions, Resources** come last.
 
 ### The Agentic family
@@ -2039,6 +2041,137 @@ What's on it:
 | No tray on a form | 2 boxes when a dropdown opens |
 | Optional fields get the hairline | Buttons for small choices |
 
+## 4. Sumico, Inc.
+
+### 4.1 Overview
+
+Sumico, Inc. has its own look: a computer company from 1985, booting up on a CRT screen. It does not use the Masumi logo rules, palette balance or typefaces from Section 1. It shares one color with the family, Iris Flower `#FF51FF`.
+
+All files are in `Sumico/`, one folder per platform.
+
+### 4.2 Logo (Locked)
+
+**Primary logo:** `Sumico/Logo/sumico-logo-crt.png` (1200 x 896).
+
+The logo reads **SUMICO** with a small **INC.** centred underneath. A pixel `>` prompt chevron sits before the name and a block cursor after it, like a command line waiting for input.
+
+| Part | Look | Color |
+|---|---|---|
+| SUMICO and INC. | Bold custom serif, glowing | Cream `#F4EBD8` |
+| `>` chevron | Stepped pixel shape | Iris Flower `#FF51FF` |
+| Block cursor | Solid tall rectangle | Iris Flower `#FF51FF` |
+| Screen | Rounded CRT screen with soft bloom, fine scanlines and a slight red and blue fringe | Navy `#0B1029` |
+
+The AI drawn master is the approved logo. Font rebuilds (Merriweather Black, Source Serif 4 Black) were tried and not picked. The lettering is custom drawn, so there is no font to set it in.
+
+<img src="Sumico/Logo/sumico-logo-crt.png" width="480" alt="Sumico, Inc. logo: cream serif SUMICO and INC. with an Iris pixel chevron and block cursor on a navy CRT screen">
+
+**Vector versions.** Traced from the master, for places that need a vector.
+
+| File (`Sumico/Logo/`) | What it is | Use for |
+|---|---|---|
+| `sumico-logo-crt.png` | The master, with glow and scanlines | Everywhere it fits. First choice |
+| `sumico-logo-flat.svg` | Flat cream and Iris on navy, no glow | Small sizes, embroidery, single color print |
+| `sumico-logo-transparent.svg` | Flat cream and Iris, no background | Placing on your own dark background |
+| `sumico-logo-glow.svg` | Glow built from 12 stacked outlines, no filters | Figma and print, where SVG filters get dropped |
+
+### 4.3 Profile mark (Locked)
+
+**Profile mark:** `>S▌`, the chevron, the S and the cursor. Use it for profile pictures and square logo slots. It stays readable when it's small, where the full wordmark does not.
+
+A chevron and cursor only version was tried and not picked.
+
+<img src="Sumico/X/sumico-x-pfp-navy-1080.png" width="200" alt="Sumico profile mark on navy: Iris chevron, cream S, Iris cursor"> <img src="Sumico/X/sumico-x-pfp-black-1080.png" width="200" alt="Sumico profile mark on black">
+
+### 4.4 Color
+
+| Name | Hex | Use |
+|---|---|---|
+| Cream | `#F4EBD8` | SUMICO, INC. and the S |
+| Iris Flower | `#FF51FF` | Chevron and cursor only |
+| Navy | `#0B1029` | Screen background, navy set |
+| Black | `#000000` | Screen background, black set |
+| White | `#FFFFFF` | Background, white set |
+
+- **Navy or black as the main background:** both are ready. Which leads is **Open**.
+- **Iris stays on the chevron and cursor.** The letters are never Iris.
+- Iris on white is low contrast, so on the white set keep Iris to the chevron and cursor and never use it for small text.
+- Other Masumi colors (Scarlet, Electric Pink, Persimmon, Vivid Sakura, Sand, Golden Yellow, Peach Blossom, Crimson Purple and gradients of them) were tried on the accents and as screen colors. None were picked.
+
+### 4.5 Social media (Locked)
+
+Most files come in navy and black. Instagram, YouTube and Web also have white. The wordmark is placed so the platform's round avatar never covers it.
+
+**X** (`Sumico/X/`)
+
+| File | Size | Use |
+|---|---|---|
+| `sumico-x-pfp-navy-400.png`, `sumico-x-pfp-black-400.png` | 400 x 400 | Profile picture |
+| `sumico-x-pfp-navy-1080.png`, `sumico-x-pfp-black-1080.png` | 1080 x 1080 | Profile picture, high res |
+| `sumico-x-header-navy.png`, `sumico-x-header-black.png` | 1500 x 500 | Header. Wordmark sits right of centre, the avatar covers the bottom left |
+
+<img src="Sumico/X/sumico-x-header-navy.png" width="600" alt="Sumico X header on navy">
+
+**LinkedIn profile** (`Sumico/LinkedIn/Profile/`)
+
+| File | Size | Use |
+|---|---|---|
+| `sumico-linkedin-pfp-navy.png`, `sumico-linkedin-pfp-black.png` | 400 x 400 | Profile picture |
+| `sumico-linkedin-banner-navy.png`, `sumico-linkedin-banner-black.png` | 1584 x 396 | Banner. Wordmark sits on the right, the avatar covers the left third |
+
+<img src="Sumico/LinkedIn/Profile/sumico-linkedin-banner-black.png" width="600" alt="Sumico LinkedIn banner on black">
+
+**LinkedIn company page** (`Sumico/LinkedIn/Company/`)
+
+| File | Size | Use |
+|---|---|---|
+| `sumico-linkedin-company-logo-navy.png`, `sumico-linkedin-company-logo-black.png` | 300 x 300 | Square company logo |
+| `sumico-linkedin-company-cover-navy.png`, `sumico-linkedin-company-cover-black.png` | 1128 x 191 | Cover. The logo tile sits bottom left |
+
+**Instagram** (`Sumico/Instagram/`)
+
+| File | Size | Use |
+|---|---|---|
+| `sumico-instagram-pfp-navy.png`, `sumico-instagram-pfp-white.png` | 1080 x 1080 | Profile picture |
+| `sumico-instagram-post-navy.png`, `sumico-instagram-post-white.png` | 1080 x 1350 | Portrait post |
+| `sumico-instagram-story-navy.png`, `sumico-instagram-story-white.png` | 1080 x 1920 | Story |
+
+**YouTube** (`Sumico/YouTube/`)
+
+| File | Size | Use |
+|---|---|---|
+| `sumico-youtube-banner-navy.png`, `sumico-youtube-banner-white.png` | 2560 x 1440 | Channel banner. The logo fits inside the 1546 x 423 safe area that shows on every device |
+
+**Web** (`Sumico/Web/`)
+
+| File | Size | Use |
+|---|---|---|
+| `sumico-og-link-navy.png`, `sumico-og-link-white.png` | 1200 x 630 | Link preview image |
+
+### 4.6 Status
+
+| Area | Status |
+|---|---|
+| Logo | Locked (AI drawn master) |
+| Profile mark | Locked (`>S▌`) |
+| Colors | Locked (cream, Iris Flower, navy, black, white) |
+| Main background, navy or black | Open |
+| Social media files | Locked |
+| Typeface for text beyond the logo | Open |
+| Clear space and minimum size | Open |
+| Voice and tone | Open |
+
+### 4.7 Do's and don'ts
+
+| Do | Don't |
+|---|---|
+| Use the AI drawn master first | Retype the logo in a font |
+| Keep the chevron and cursor Iris | Recolor them with other palette colors |
+| Use the `>S▌` mark for avatars | Squeeze the full wordmark into a circle |
+| Keep the wordmark clear of the avatar on banners | Center it where the avatar covers it |
+| Use the white set on light backgrounds | Put the cream letters on a light background |
+| Use the flat or glow SVG where a vector is needed | Stretch, rotate or crop the CRT screen unevenly |
+
 ---
 
 ## Governance
@@ -2087,6 +2220,8 @@ Work that is underway and not final. Do not treat any of it as locked. When an i
 | 17 | Wordmarks for Masumi Standard and Masumi Agent Wallet, if needed (Sokosumi and Marketing OS wordmarks are done) | All brands | Open |
 | 18 | CMO.XYZ logo clear space and minimum width: confirm the proposed values | Section 3 | Approved 2026-11-24 |
 | 19 | CMO.XYZ UI/UX rules (Section 3.14) | Section 3 | Approved 2026-12-01 |
+| 20 | Sumico, Inc.: navy or black as the main background | Section 4 | Open |
+| 21 | Sumico, Inc.: typeface, clear space, minimum size and voice | Section 4 | Open |
 
 ---
 
@@ -2108,6 +2243,7 @@ All paths are relative to this file. Keep this file and these folders together.
 | CMO.XYZ | `logos/cmo-xyz/SVG/` (approved SVGs, see Section 3.3) |
 | CMO.XYZ | `logos/cmo-xyz/PNG/` (approved transparent PNGs) |
 | CMO.XYZ | `logos/cmo-xyz/Favicon/` (favicon and app icons, Iris background) |
+| Sumico, Inc. | `Sumico/Logo/` (CRT master PNG and 3 SVGs, see Section 4.2) |
 
 ### Slides (`Masumi Family Brand Guide Slides/`)
 
@@ -2161,6 +2297,18 @@ Screenshots of `sources/cmo-xyz-brand-guide.html`, one per guide section. Re-cap
 | `UI/cmo-xyz-ui-guide.html` | The visual guide, one web page with every part live | 3.14 |
 | `UI/cmo-xyz-ui-guide-preview.png` | Preview of the visual guide | 3.14 |
 | `UI/images/` | Images of every part and state. Re-capture them when the guide changes | 3.14 |
+
+### Sumico, Inc. (`Sumico/`)
+
+| Folder | Contents | Section |
+|---|---|---|
+| `Sumico/Logo/` | CRT master PNG, flat, transparent and glow SVGs | 4.2 |
+| `Sumico/X/` | Profile pictures and headers, navy and black | 4.5 |
+| `Sumico/LinkedIn/Profile/` | Profile pictures and banners, navy and black | 4.5 |
+| `Sumico/LinkedIn/Company/` | Company logos and covers, navy and black | 4.5 |
+| `Sumico/Instagram/` | Profile picture, post and story, navy and white | 4.5 |
+| `Sumico/YouTube/` | Channel banners, navy and white | 4.5 |
+| `Sumico/Web/` | Link preview images, navy and white | 4.5 |
 
 ### Editable sources (`sources/`)
 
