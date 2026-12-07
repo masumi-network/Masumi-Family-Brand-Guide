@@ -2215,7 +2215,22 @@ Every file comes in all 3 colourways. Names end in `-iris`, `-white` or `-scarle
 |---|---|---|
 | `sumico-og-link-<c>.png` | 1200 x 630 | S off the edges, link preview image |
 
-### 4.9 Status
+### 4.9 Launch video
+
+`Sumico/Video/sumico-launch-video-iris-1920x1080.mp4`: 6 seconds, 16:9, 1920 x 1080, 30 fps, with sound. Iris colourway.
+
+| Time | What happens |
+|---|---|
+| 0.1 to 1.05 s | The 3 lines streak in from both edges with motion blur and lock into the S, still dim |
+| 1.05 s | The S squashes slightly as the lines lock |
+| 1.1 to 1.55 s | Neon flicker, then the S pops to full glow with a soft flash |
+| 1.75 to 2.2 s | "Sumico, Inc." flickers on |
+| 2.9 s | A white shine sweeps across the S |
+| to 6 s | Slow push in, gentle glow breathing, fade out of the sound |
+
+Sound is sound design only, no song: whooshes, digital ticks, neon crackle and a cinematic hit with one short 80s synth chord. Other formats (1:1, 9:16, other colourways) are made on request.
+
+### 4.10 Status
 
 | Area | Status |
 |---|---|
@@ -2228,7 +2243,7 @@ Every file comes in all 3 colourways. Names end in `-iris`, `-white` or `-scarle
 | Typeface for text beyond the logo | Open |
 | Voice and tone | Open |
 
-### 4.10 Do's and don'ts
+### 4.11 Do's and don'ts
 
 <img src="Sumico/Guide/sumico-dos-and-donts.png" width="600" alt="Sumico do and don't examples">
 
@@ -2381,6 +2396,7 @@ Screenshots of `sources/cmo-xyz-brand-guide.html`, one per guide section. Re-cap
 | `Sumico/Instagram/` | Simple S and S bleed profile pictures, post and story, 3 colourways | 4.8 |
 | `Sumico/YouTube/` | Channel banners, 3 colourways | 4.8 |
 | `Sumico/Web/` | Link preview images, 3 colourways | 4.8 |
+| `Sumico/Video/` | Launch video, 16:9 | 4.9 |
 
 ### Editable sources (`sources/`)
 
