@@ -2094,11 +2094,12 @@ The S is one continuous shape drawn with 3 parallel lines.
 | Slant | 16° to the right |
 | Arms | Top arm runs long to the right, bottom arm runs long to the left |
 
-There are 2 profile picture styles. Both are made for every platform and colourway:
+There are 3 profile picture styles, made in every colourway:
 
 | Style | File tag | Look |
 |---|---|---|
 | **Simple S** | `-pfp-s-` / `-logo-s-` | The whole S centred, 65% of the width. Reads well in a circle crop |
+| **Stacked** | `-pfp-stacked-` / `-logo-stacked-` | Square with the S over the name. X and LinkedIn only |
 | **S bleed** | `-pfp-bleed-` / `-logo-bleed-` | The S zoomed in so both arms run off the edges |
 
 <img src="Sumico/Instagram/sumico-instagram-pfp-s-iris.png" width="160" alt="Simple S profile picture, iris"> <img src="Sumico/Instagram/sumico-instagram-pfp-bleed-iris.png" width="160" alt="S bleed profile picture, iris"> <img src="Sumico/Instagram/sumico-instagram-pfp-s-white.png" width="160" alt="Simple S profile picture, white"> <img src="Sumico/Instagram/sumico-instagram-pfp-bleed-scarlet.png" width="160" alt="S bleed profile picture, scarlet">
@@ -2136,38 +2137,52 @@ Dark colourways (iris and scarlet) get a soft neon glow in their PNGs: 3 screen 
 
 Every file comes in all 3 colourways. Names end in `-iris`, `-white` or `-scarlet` before `.png`.
 
+**X and LinkedIn: styles.** Every profile picture and banner comes in every style and all 3 colourways, one folder per style.
+
+| Profile picture style | Folder | Look |
+|---|---|---|
+| `s` | `PFP/s/` | Simple S, whole S centred |
+| `bleed` | `PFP/bleed/` | S zoomed in, both arms run off the edges |
+| `stacked` | `PFP/stacked/` | Square with the stacked logo: S over the name |
+
+| Banner style | Folder | Look |
+|---|---|---|
+| `bleed` | `bleed/` | S off the edges, shifted right to clear the profile picture |
+| `bleed-centred` | `bleed-centred/` | S off the edges, centred, smaller S with more open space |
+| `side-by-side` | `side-by-side/` | Side by side lockup, centred |
+| `name-over-lines` | `name-over-lines/` | Name over lines lockup, centred |
+
+`<style>` below is one of the styles above and `<c>` is `iris`, `white` or `scarlet`.
+
 **X** (`Sumico/X/`)
 
-| File | Size | Layout |
+| Folder | File | Size |
 |---|---|---|
-| `sumico-x-pfp-s-1080-<c>.png` | 1080 x 1080 | Simple S |
-| `sumico-x-pfp-s-400-<c>.png` | 400 x 400 | Simple S |
-| `sumico-x-pfp-bleed-1080-<c>.png` | 1080 x 1080 | S bleed |
-| `sumico-x-pfp-bleed-400-<c>.png` | 400 x 400 | S bleed |
-| `sumico-x-header-<c>.png` | 1500 x 500 | S off the edges, name right of centre to clear the avatar |
+| `X/PFP/<style>/` | `sumico-x-pfp-<style>-1080-<c>.png` | 1080 x 1080 |
+| `X/PFP/<style>/` | `sumico-x-pfp-<style>-400-<c>.png` | 400 x 400 |
+| `X/Header/<style>/` | `sumico-x-header-<style>-<c>.png` | 1500 x 500 |
 
-<img src="Sumico/X/sumico-x-header-iris.png" width="600" alt="Sumico X header, iris">
+<img src="Sumico/X/PFP/s/sumico-x-pfp-s-400-iris.png" width="140" alt="X profile picture, simple S, iris"> <img src="Sumico/X/PFP/bleed/sumico-x-pfp-bleed-400-iris.png" width="140" alt="X profile picture, S bleed, iris"> <img src="Sumico/X/PFP/stacked/sumico-x-pfp-stacked-400-iris.png" width="140" alt="X profile picture, stacked, iris">
+
+<img src="Sumico/X/Header/bleed/sumico-x-header-bleed-iris.png" width="600" alt="X header, S off the edges, iris">
 
 **LinkedIn profile** (`Sumico/LinkedIn/Profile/`)
 
-| File | Size | Layout |
+| Folder | File | Size |
 |---|---|---|
-| `sumico-linkedin-pfp-s-<c>.png` | 400 x 400 | Simple S |
-| `sumico-linkedin-pfp-bleed-<c>.png` | 400 x 400 | S bleed |
-| `sumico-linkedin-banner-<c>.png` | 1584 x 396 | S off the edges, shifted right to clear the avatar |
-| `sumico-linkedin-banner-centred-<c>.png` | 1584 x 396 | S off the edges, centred, smaller S with more open space (same look as the link preview) |
+| `Profile/PFP/<style>/` | `sumico-linkedin-pfp-<style>-<c>.png` | 400 x 400 |
+| `Profile/Banner/<style>/` | `sumico-linkedin-banner-<style>-<c>.png` | 1584 x 396 |
 
-<img src="Sumico/LinkedIn/Profile/sumico-linkedin-banner-scarlet.png" width="600" alt="Sumico LinkedIn banner, scarlet">
+<img src="Sumico/LinkedIn/Profile/Banner/bleed-centred/sumico-linkedin-banner-bleed-centred-iris.png" width="600" alt="LinkedIn banner, S off the edges centred, iris">
 
-<img src="Sumico/LinkedIn/Profile/sumico-linkedin-banner-centred-iris.png" width="600" alt="Sumico LinkedIn banner, centred, iris">
+<img src="Sumico/LinkedIn/Profile/Banner/side-by-side/sumico-linkedin-banner-side-by-side-scarlet.png" width="600" alt="LinkedIn banner, side by side, scarlet">
 
 **LinkedIn company page** (`Sumico/LinkedIn/Company/`)
 
-| File | Size | Layout |
+| Folder | File | Size |
 |---|---|---|
-| `sumico-linkedin-company-logo-s-<c>.png` | 300 x 300 | Simple S |
-| `sumico-linkedin-company-logo-bleed-<c>.png` | 300 x 300 | S bleed |
-| `sumico-linkedin-company-cover-<c>.png` | 1128 x 191 | S off the edges |
+| `Company/Logo/<style>/` | `sumico-linkedin-company-logo-<style>-<c>.png` | 300 x 300 |
+| `Company/Cover/<style>/` | `sumico-linkedin-company-cover-<style>-<c>.png` | 1128 x 191 |
 
 **Instagram** (`Sumico/Instagram/`)
 
@@ -2350,9 +2365,9 @@ Screenshots of `sources/cmo-xyz-brand-guide.html`, one per guide section. Re-cap
 |---|---|---|
 | `Sumico/Guide/` | Style sheet, lockup overview, do and don't sheets | 4.1 |
 | `Sumico/Logo/` | 5 lockup folders, each with PNG, SVG and transparent SVG in iris, white and scarlet | 4.2 |
-| `Sumico/X/` | Simple S and S bleed profile pictures, headers, 3 colourways | 4.8 |
-| `Sumico/LinkedIn/Profile/` | Simple S and S bleed profile pictures, banners, 3 colourways | 4.8 |
-| `Sumico/LinkedIn/Company/` | Simple S and S bleed company logos, covers, 3 colourways | 4.8 |
+| `Sumico/X/` | `PFP/` and `Header/`, one folder per style, 3 colourways | 4.8 |
+| `Sumico/LinkedIn/Profile/` | `PFP/` and `Banner/`, one folder per style, 3 colourways | 4.8 |
+| `Sumico/LinkedIn/Company/` | `Logo/` and `Cover/`, one folder per style, 3 colourways | 4.8 |
 | `Sumico/Instagram/` | Simple S and S bleed profile pictures, post and story, 3 colourways | 4.8 |
 | `Sumico/YouTube/` | Channel banners, 3 colourways | 4.8 |
 | `Sumico/Web/` | Link preview images, 3 colourways | 4.8 |
