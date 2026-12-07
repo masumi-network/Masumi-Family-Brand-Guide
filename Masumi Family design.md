@@ -26,7 +26,7 @@ This is the single source of truth for brand across **Masumi**, **Sokosumi**, **
 - **Masumi** is the payment layer and the backend that powers Sokosumi.
 - **Sokosumi** is the workplace OS and agent marketplace.
 - **CMO.XYZ** is an autonomous marketing agent that runs on top of Sokosumi and Masumi.
-- **Sumico, Inc.** has its own retro identity, a 1985 computer company on a CRT screen (Section 4).
+- **Sumico, Inc.** has its own identity: a slanted 3 line S with a Garamond name, in 3 colourways (Section 4).
 
 Masumi and Sokosumi share one brand system: one palette, one graphic language, and Inter. CMO.XYZ has its own branding and logos, so it has its own section (Section 3). All three use Iris Flower as the primary color. Masumi and Sokosumi share one set of UI/UX rules (Section 1.10), built on shadcn/ui, Tailwind, and Radix. CMO.XYZ has its own UI rules (Section 3.14), so Section 1.10 does not apply to it. CMO.XYZ uses Dela Gothic One and PP Mori (Section 3). CMO.XYZ is the only brand with a mascot and a named agent persona.
 
@@ -36,7 +36,7 @@ Masumi and Sokosumi share one brand system: one palette, one graphic language, a
 - **1. Masumi:** logo, color, typography, graphic language, UI/UX rules and extended guidelines. Sokosumi shares these.
 - **2. Sokosumi:** what is specific to Sokosumi. It follows the shared parts in Section 1.
 - **3. CMO.XYZ:** its own section, with its overview, brand identity, logo, mascot, UI and its own rules.
-- **4. Sumico, Inc.:** its own section, with its logo, profile mark, color and social media files.
+- **4. Sumico, Inc.:** its own section, with its 5 logo lockups, S mark, colourways, type, style sheet and social media files.
 - **Governance, In process, Open decisions, Resources** come last.
 
 ### The Agentic family
@@ -2045,132 +2045,175 @@ What's on it:
 
 ### 4.1 Overview
 
-Sumico, Inc. has its own look: a computer company from 1985, booting up on a CRT screen. It does not use the Masumi logo rules, palette balance or typefaces from Section 1. It shares one color with the family, Iris Flower `#FF51FF`.
+Sumico, Inc. has its own identity: a fast, slanted **S** drawn from 3 parallel lines, with the name set in a squeezed Garamond. It does not use the Masumi logo rules, palette balance or typefaces from Section 1. It shares one color with the family, Iris Flower `#FF51FF`.
 
-All files are in `Sumico/`, one folder per platform.
+All files are in `Sumico/`, one folder per use. Every logo comes in 3 colourways (Section 4.4). The visual sheets are in `Sumico/Guide/`:
 
-### 4.2 Logo (Locked)
+| File (`Sumico/Guide/`) | What it shows |
+|---|---|
+| `sumico-style-sheet.png` | Colourways, typography, S construction, clear space, minimum size, glow |
+| `sumico-lockups.png` | All 5 lockups in all 3 colourways, with what each is for |
+| `sumico-dos-and-donts.png` | Do and don't examples |
 
-**Primary logo:** `Sumico/Logo/sumico-logo-crt.png` (1200 x 896).
+<img src="Sumico/Guide/sumico-style-sheet.png" width="600" alt="Sumico style sheet: colourways, typography, S construction and clear space">
 
-The logo reads **SUMICO** with a small **INC.** centred underneath. A pixel `>` prompt chevron sits before the name and a block cursor after it, like a command line waiting for input.
+### 4.2 Logo lockups (Locked)
 
-| Part | Look | Color |
+There are 5 lockups. All are built from the same S and the same name, at one fixed ratio: the S at scale 0.62 next to the name at size 96.
+
+| Lockup | Folder (`Sumico/Logo/`) | Use for |
 |---|---|---|
-| SUMICO and INC. | Bold custom serif, glowing | Cream `#F4EBD8` |
-| `>` chevron | Stepped pixel shape | Iris Flower `#FF51FF` |
-| Block cursor | Solid tall rectangle | Iris Flower `#FF51FF` |
-| Screen | Rounded CRT screen with soft bloom, fine scanlines and a slight red and blue fringe | Navy `#0B1029` |
+| **S mark** | `s-mark/` | App icons, favicons, profile pictures, small spaces |
+| **Side by side** (main logo) | `side-by-side/` | Headers, decks, documents, email signatures |
+| **Stacked** | `stacked/` | Square and tall spaces: posts, stories, covers |
+| **Name over lines** | `name-over-lines/` | Wordmark when the S is already shown nearby. The 3 lines of the S run under the name |
+| **S off the edges** | `s-off-the-edges/` | Banners and full bleed headers. The top arm runs off the right edge and the bottom arm off the left. The founder's pick |
 
-The AI drawn master is the approved logo. Font rebuilds (Merriweather Black, Source Serif 4 Black) were tried and not picked. The lettering is custom drawn, so there is no font to set it in.
+<img src="Sumico/Guide/sumico-lockups.png" width="600" alt="All 5 Sumico lockups in iris, white and scarlet colourways">
 
-<img src="Sumico/Logo/sumico-logo-crt.png" width="480" alt="Sumico, Inc. logo: cream serif SUMICO and INC. with an Iris pixel chevron and block cursor on a navy CRT screen">
+**Files in each lockup folder.** Named `sumico-<lockup>-<colourway>`:
 
-**Vector versions.** Traced from the master, for places that need a vector.
+| File | What it is |
+|---|---|
+| `sumico-<lockup>-<colourway>.png` | 2000 px on the long side, glow included on dark colourways. S off the edges is 3000 x 1000 |
+| `sumico-<lockup>-<colourway>.svg` | Flat vector with its background |
+| `sumico-<lockup>-<colourway>-transparent.svg` | Flat vector, no background, for dark surfaces. Iris and scarlet only |
 
-| File (`Sumico/Logo/`) | What it is | Use for |
+Colourways are `iris`, `white` and `scarlet`. Clear space is built into every file.
+
+**Stacked name centring.** In the stacked lockup the name sits 4.2% of its width right of centre. "Sumico" is heavy and ", Inc." is light, so the true centre looks off. The shift makes it read as centred under the S.
+
+### 4.3 S mark and profile pictures (Locked)
+
+The S is one continuous shape drawn with 3 parallel lines.
+
+| Part | Value |
+|---|---|
+| Lines | 3, parallel, one continuous S |
+| Line weight to gap | 16 to 8 (2 : 1) |
+| Slant | 16° to the right |
+| Arms | Top arm runs long to the right, bottom arm runs long to the left |
+
+There are 2 profile picture styles. Both are made for every platform and colourway:
+
+| Style | File tag | Look |
 |---|---|---|
-| `sumico-logo-crt.png` | The master, with glow and scanlines | Everywhere it fits. First choice |
-| `sumico-logo-flat.svg` | Flat cream and Iris on navy, no glow | Small sizes, embroidery, single color print |
-| `sumico-logo-transparent.svg` | Flat cream and Iris, no background | Placing on your own dark background |
-| `sumico-logo-glow.svg` | Glow built from 12 stacked outlines, no filters | Figma and print, where SVG filters get dropped |
+| **Simple S** | `-pfp-s-` / `-logo-s-` | The whole S centred, 65% of the width. Reads well in a circle crop |
+| **S bleed** | `-pfp-bleed-` / `-logo-bleed-` | The S zoomed in so both arms run off the edges |
 
-### 4.3 Profile mark (Locked)
+<img src="Sumico/Instagram/sumico-instagram-pfp-s-iris.png" width="160" alt="Simple S profile picture, iris"> <img src="Sumico/Instagram/sumico-instagram-pfp-bleed-iris.png" width="160" alt="S bleed profile picture, iris"> <img src="Sumico/Instagram/sumico-instagram-pfp-s-white.png" width="160" alt="Simple S profile picture, white"> <img src="Sumico/Instagram/sumico-instagram-pfp-bleed-scarlet.png" width="160" alt="S bleed profile picture, scarlet">
 
-**Profile mark:** `>S▌`, the chevron, the S and the cursor. Use it for profile pictures and square logo slots. It stays readable when it's small, where the full wordmark does not.
+### 4.4 Colourways (Locked)
 
-A chevron and cursor only version was tried and not picked.
+| Colourway | Tag | Background | S | Name | Glow |
+|---|---|---|---|---|---|
+| **Iris on black** (main) | `iris` | Black `#000000` | Iris Flower `#FF51FF` | White `#FFFFFF` | Yes |
+| **White** | `white` | White `#FFFFFF` | Iris Flower `#FF51FF` | Near black `#0B0B0C` | No, always flat |
+| **Scarlet and Golden** | `scarlet` | Near black `#0B0B0C` | Scarlet `#FA140A` | Golden `#FFD300` | Yes |
 
-<img src="Sumico/X/sumico-x-pfp-navy-1080.png" width="200" alt="Sumico profile mark on navy: Iris chevron, cream S, Iris cursor"> <img src="Sumico/X/sumico-x-pfp-black-1080.png" width="200" alt="Sumico profile mark on black">
+Use one colourway at a time. Do not mix the S of one with the name of another.
 
-### 4.4 Color
+### 4.5 Typography (Locked)
 
-| Name | Hex | Use |
+| Use | Typeface | Setting |
 |---|---|---|
-| Cream | `#F4EBD8` | SUMICO, INC. and the S |
-| Iris Flower | `#FF51FF` | Chevron and cursor only |
-| Navy | `#0B1029` | Screen background, navy set |
-| Black | `#000000` | Screen background, black set |
-| White | `#FFFFFF` | Background, white set |
+| The name "Sumico, Inc." | EB Garamond ExtraBold | Width 82%, tracking −2, sentence case, with the comma |
 
-- **Navy or black as the main background:** both are ready. Which leads is **Open**.
-- **Iris stays on the chevron and cursor.** The letters are never Iris.
-- Iris on white is low contrast, so on the white set keep Iris to the chevron and cursor and never use it for small text.
-- Other Masumi colors (Scarlet, Electric Pink, Persimmon, Vivid Sakura, Sand, Golden Yellow, Peach Blossom, Crimson Purple and gradients of them) were tried on the accents and as screen colors. None were picked.
+The name is never retyped in another font. Use the logo files. Typeface for text beyond the logo is **Open**.
 
-### 4.5 Social media (Locked)
+### 4.6 Clear space and minimum size (Locked)
 
-Most files come in navy and black. Instagram, YouTube and Web also have white. The wordmark is placed so the platform's round avatar never covers it.
+- **Clear space:** 35% of the S height on every side. Every file already includes it.
+- **Minimum size, S mark:** 24 px tall on screen, 8 mm in print.
+- **Minimum size, side by side and stacked:** 120 px wide on screen, 30 mm in print.
+- Below those sizes, use the S mark alone.
+
+### 4.7 Glow (Locked)
+
+Dark colourways (iris and scarlet) get a soft neon glow in their PNGs: 3 screen layers, a wide haze, a mid bloom and the sharp line on top. The white colourway is always flat. SVGs are flat, so the glow is only in the PNGs.
+
+### 4.8 Social media (Locked)
+
+Every file comes in all 3 colourways. Names end in `-iris`, `-white` or `-scarlet` before `.png`.
 
 **X** (`Sumico/X/`)
 
-| File | Size | Use |
+| File | Size | Layout |
 |---|---|---|
-| `sumico-x-pfp-navy-400.png`, `sumico-x-pfp-black-400.png` | 400 x 400 | Profile picture |
-| `sumico-x-pfp-navy-1080.png`, `sumico-x-pfp-black-1080.png` | 1080 x 1080 | Profile picture, high res |
-| `sumico-x-header-navy.png`, `sumico-x-header-black.png` | 1500 x 500 | Header. Wordmark sits right of centre, the avatar covers the bottom left |
+| `sumico-x-pfp-s-1080-<c>.png` | 1080 x 1080 | Simple S |
+| `sumico-x-pfp-s-400-<c>.png` | 400 x 400 | Simple S |
+| `sumico-x-pfp-bleed-1080-<c>.png` | 1080 x 1080 | S bleed |
+| `sumico-x-pfp-bleed-400-<c>.png` | 400 x 400 | S bleed |
+| `sumico-x-header-<c>.png` | 1500 x 500 | S off the edges, name right of centre to clear the avatar |
 
-<img src="Sumico/X/sumico-x-header-navy.png" width="600" alt="Sumico X header on navy">
+<img src="Sumico/X/sumico-x-header-iris.png" width="600" alt="Sumico X header, iris">
 
 **LinkedIn profile** (`Sumico/LinkedIn/Profile/`)
 
-| File | Size | Use |
+| File | Size | Layout |
 |---|---|---|
-| `sumico-linkedin-pfp-navy.png`, `sumico-linkedin-pfp-black.png` | 400 x 400 | Profile picture |
-| `sumico-linkedin-banner-navy.png`, `sumico-linkedin-banner-black.png` | 1584 x 396 | Banner. Wordmark sits on the right, the avatar covers the left third |
+| `sumico-linkedin-pfp-s-<c>.png` | 400 x 400 | Simple S |
+| `sumico-linkedin-pfp-bleed-<c>.png` | 400 x 400 | S bleed |
+| `sumico-linkedin-banner-<c>.png` | 1584 x 396 | S off the edges, shifted right to clear the avatar |
 
-<img src="Sumico/LinkedIn/Profile/sumico-linkedin-banner-black.png" width="600" alt="Sumico LinkedIn banner on black">
+<img src="Sumico/LinkedIn/Profile/sumico-linkedin-banner-scarlet.png" width="600" alt="Sumico LinkedIn banner, scarlet">
 
 **LinkedIn company page** (`Sumico/LinkedIn/Company/`)
 
-| File | Size | Use |
+| File | Size | Layout |
 |---|---|---|
-| `sumico-linkedin-company-logo-navy.png`, `sumico-linkedin-company-logo-black.png` | 300 x 300 | Square company logo |
-| `sumico-linkedin-company-cover-navy.png`, `sumico-linkedin-company-cover-black.png` | 1128 x 191 | Cover. The logo tile sits bottom left |
+| `sumico-linkedin-company-logo-s-<c>.png` | 300 x 300 | Simple S |
+| `sumico-linkedin-company-logo-bleed-<c>.png` | 300 x 300 | S bleed |
+| `sumico-linkedin-company-cover-<c>.png` | 1128 x 191 | S off the edges |
 
 **Instagram** (`Sumico/Instagram/`)
 
-| File | Size | Use |
+| File | Size | Layout |
 |---|---|---|
-| `sumico-instagram-pfp-navy.png`, `sumico-instagram-pfp-white.png` | 1080 x 1080 | Profile picture |
-| `sumico-instagram-post-navy.png`, `sumico-instagram-post-white.png` | 1080 x 1350 | Portrait post |
-| `sumico-instagram-story-navy.png`, `sumico-instagram-story-white.png` | 1080 x 1920 | Story |
+| `sumico-instagram-pfp-s-<c>.png` | 1080 x 1080 | Simple S |
+| `sumico-instagram-pfp-bleed-<c>.png` | 1080 x 1080 | S bleed |
+| `sumico-instagram-post-<c>.png` | 1080 x 1350 | Stacked, centred |
+| `sumico-instagram-story-<c>.png` | 1080 x 1920 | Stacked, centred |
+
+<img src="Sumico/Instagram/sumico-instagram-post-iris.png" width="200" alt="Instagram post, iris"> <img src="Sumico/Instagram/sumico-instagram-post-white.png" width="200" alt="Instagram post, white"> <img src="Sumico/Instagram/sumico-instagram-post-scarlet.png" width="200" alt="Instagram post, scarlet">
 
 **YouTube** (`Sumico/YouTube/`)
 
-| File | Size | Use |
+| File | Size | Layout |
 |---|---|---|
-| `sumico-youtube-banner-navy.png`, `sumico-youtube-banner-white.png` | 2560 x 1440 | Channel banner. The logo fits inside the 1546 x 423 safe area that shows on every device |
+| `sumico-youtube-banner-<c>.png` | 2560 x 1440 | S off the edges, inside the 1546 x 423 safe area |
 
 **Web** (`Sumico/Web/`)
 
-| File | Size | Use |
+| File | Size | Layout |
 |---|---|---|
-| `sumico-og-link-navy.png`, `sumico-og-link-white.png` | 1200 x 630 | Link preview image |
+| `sumico-og-link-<c>.png` | 1200 x 630 | S off the edges, link preview image |
 
-### 4.6 Status
+### 4.9 Status
 
 | Area | Status |
 |---|---|
-| Logo | Locked (AI drawn master) |
-| Profile mark | Locked (`>S▌`) |
-| Colors | Locked (cream, Iris Flower, navy, black, white) |
-| Main background, navy or black | Open |
+| S mark | Locked |
+| Lockups (5) | Locked |
+| Colourways (iris, white, scarlet) | Locked |
+| Name typeface | Locked (EB Garamond ExtraBold, 82% width) |
+| Clear space and minimum size | Locked |
 | Social media files | Locked |
 | Typeface for text beyond the logo | Open |
-| Clear space and minimum size | Open |
 | Voice and tone | Open |
 
-### 4.7 Do's and don'ts
+### 4.10 Do's and don'ts
+
+<img src="Sumico/Guide/sumico-dos-and-donts.png" width="600" alt="Sumico do and don't examples">
 
 | Do | Don't |
 |---|---|
-| Use the AI drawn master first | Retype the logo in a font |
-| Keep the chevron and cursor Iris | Recolor them with other palette colors |
-| Use the `>S▌` mark for avatars | Squeeze the full wordmark into a circle |
-| Keep the wordmark clear of the avatar on banners | Center it where the avatar covers it |
-| Use the white set on light backgrounds | Put the cream letters on a light background |
-| Use the flat or glow SVG where a vector is needed | Stretch, rotate or crop the CRT screen unevenly |
+| Use the files as supplied | Stretch, squash or rotate the logo |
+| Keep the white colourway flat | Add glow on a white background |
+| Use one colourway at a time | Recolor the S or mix colourways |
+| Use the simple S for small and circle crops | Shrink a full lockup below its minimum size |
+| Use S off the edges for banners | Put the logo on busy photos or patterns |
+| Use the logo files for the name | Retype "Sumico, Inc." in another font |
 
 ---
 
@@ -2220,8 +2263,8 @@ Work that is underway and not final. Do not treat any of it as locked. When an i
 | 17 | Wordmarks for Masumi Standard and Masumi Agent Wallet, if needed (Sokosumi and Marketing OS wordmarks are done) | All brands | Open |
 | 18 | CMO.XYZ logo clear space and minimum width: confirm the proposed values | Section 3 | Approved 2026-11-24 |
 | 19 | CMO.XYZ UI/UX rules (Section 3.14) | Section 3 | Approved 2026-12-01 |
-| 20 | Sumico, Inc.: navy or black as the main background | Section 4 | Open |
-| 21 | Sumico, Inc.: typeface, clear space, minimum size and voice | Section 4 | Open |
+| 20 | Sumico, Inc.: main background | Section 4 | Closed: 3 colourways locked, iris on black is main |
+| 21 | Sumico, Inc.: typeface for text beyond the logo, and voice | Section 4 | Open |
 
 ---
 
@@ -2243,7 +2286,7 @@ All paths are relative to this file. Keep this file and these folders together.
 | CMO.XYZ | `logos/cmo-xyz/SVG/` (approved SVGs, see Section 3.3) |
 | CMO.XYZ | `logos/cmo-xyz/PNG/` (approved transparent PNGs) |
 | CMO.XYZ | `logos/cmo-xyz/Favicon/` (favicon and app icons, Iris background) |
-| Sumico, Inc. | `Sumico/Logo/` (CRT master PNG and 3 SVGs, see Section 4.2) |
+| Sumico, Inc. | `Sumico/Logo/` (5 lockups, 3 colourways, PNG and SVG, see Section 4.2) |
 
 ### Slides (`Masumi Family Brand Guide Slides/`)
 
@@ -2302,13 +2345,14 @@ Screenshots of `sources/cmo-xyz-brand-guide.html`, one per guide section. Re-cap
 
 | Folder | Contents | Section |
 |---|---|---|
-| `Sumico/Logo/` | CRT master PNG, flat, transparent and glow SVGs | 4.2 |
-| `Sumico/X/` | Profile pictures and headers, navy and black | 4.5 |
-| `Sumico/LinkedIn/Profile/` | Profile pictures and banners, navy and black | 4.5 |
-| `Sumico/LinkedIn/Company/` | Company logos and covers, navy and black | 4.5 |
-| `Sumico/Instagram/` | Profile picture, post and story, navy and white | 4.5 |
-| `Sumico/YouTube/` | Channel banners, navy and white | 4.5 |
-| `Sumico/Web/` | Link preview images, navy and white | 4.5 |
+| `Sumico/Guide/` | Style sheet, lockup overview, do and don't sheets | 4.1 |
+| `Sumico/Logo/` | 5 lockup folders, each with PNG, SVG and transparent SVG in iris, white and scarlet | 4.2 |
+| `Sumico/X/` | Simple S and S bleed profile pictures, headers, 3 colourways | 4.8 |
+| `Sumico/LinkedIn/Profile/` | Simple S and S bleed profile pictures, banners, 3 colourways | 4.8 |
+| `Sumico/LinkedIn/Company/` | Simple S and S bleed company logos, covers, 3 colourways | 4.8 |
+| `Sumico/Instagram/` | Simple S and S bleed profile pictures, post and story, 3 colourways | 4.8 |
+| `Sumico/YouTube/` | Channel banners, 3 colourways | 4.8 |
+| `Sumico/Web/` | Link preview images, 3 colourways | 4.8 |
 
 ### Editable sources (`sources/`)
 
