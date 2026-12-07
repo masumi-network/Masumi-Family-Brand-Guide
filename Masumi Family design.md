@@ -2071,13 +2071,21 @@ There are 5 lockups. All are built from the same S and the same name, at one fix
 
 <img src="Sumico/Guide/sumico-lockups.png" width="600" alt="All 5 Sumico lockups in iris, white and scarlet colourways">
 
-**Files in each lockup folder.** Named `sumico-<lockup>-<colourway>`:
+**Glow logos (main).** Every lockup folder holds the glow versions only, in iris and scarlet. Use these by default.
 
-| File | What it is |
+| File (`Sumico/Logo/<lockup>/`) | What it is |
 |---|---|
-| `sumico-<lockup>-<colourway>.png` | 2000 px on the long side, glow included on dark colourways. S off the edges is 3000 x 1000 |
-| `sumico-<lockup>-<colourway>.svg` | Flat vector with its background |
-| `sumico-<lockup>-<colourway>-transparent.svg` | Flat vector, no background, for dark surfaces. Iris and scarlet only |
+| `sumico-<lockup>-<colourway>.png` | 2000 px on the long side, with glow. S off the edges is 3000 x 1000 |
+| `sumico-<lockup>-<colourway>.svg` | Vector with glow and its background |
+| `sumico-<lockup>-<colourway>-transparent.svg` | Vector with glow, no background, for dark surfaces |
+
+**No glow (specific use cases only).** Flat versions live in `Sumico/Logo/no-glow/<lockup>/`. Use them only where glow can't work: print, embroidery, engraving, single colour production, very small sizes, or tools that drop SVG filters. The white colourway is always flat, so its files are here too.
+
+| File (`Sumico/Logo/no-glow/<lockup>/`) | What it is |
+|---|---|
+| `sumico-<lockup>-<colourway>.svg` | Flat vector with its background, iris, scarlet and white |
+| `sumico-<lockup>-<colourway>-transparent.svg` | Flat vector, no background, iris and scarlet |
+| `sumico-<lockup>-white.png` | White colourway PNG, 2000 px on the long side |
 
 Colourways are `iris`, `white` and `scarlet`. Clear space is built into every file.
 
@@ -2131,7 +2139,7 @@ The name is never retyped in another font. Use the logo files. Typeface for text
 
 ### 4.7 Glow (Locked)
 
-Dark colourways (iris and scarlet) get a soft neon glow in their PNGs: 3 screen layers, a wide haze, a mid bloom and the sharp line on top. The white colourway is always flat. SVGs are flat, so the glow is only in the PNGs.
+The glow logos are the main logos. Iris and scarlet get a soft neon glow: a wide haze, a mid bloom and the sharp line on top. The glow is in both the PNGs and the SVGs (the SVGs use an SVG blur filter, a close match to the PNG). The white colourway is always flat. Flat versions without glow are in `Sumico/Logo/no-glow/` and are only for specific use cases (Section 4.2).
 
 ### 4.8 Social media (Locked)
 
@@ -2227,6 +2235,7 @@ Every file comes in all 3 colourways. Names end in `-iris`, `-white` or `-scarle
 | Do | Don't |
 |---|---|
 | Use the files as supplied | Stretch, squash or rotate the logo |
+| Use the glow logos by default | Use the no-glow files where glow works |
 | Keep the white colourway flat | Add glow on a white background |
 | Use one colourway at a time | Recolor the S or mix colourways |
 | Use the simple S for small and circle crops | Shrink a full lockup below its minimum size |
@@ -2304,7 +2313,7 @@ All paths are relative to this file. Keep this file and these folders together.
 | CMO.XYZ | `logos/cmo-xyz/SVG/` (approved SVGs, see Section 3.3) |
 | CMO.XYZ | `logos/cmo-xyz/PNG/` (approved transparent PNGs) |
 | CMO.XYZ | `logos/cmo-xyz/Favicon/` (favicon and app icons, Iris background) |
-| Sumico, Inc. | `Sumico/Logo/` (5 lockups, 3 colourways, PNG and SVG, see Section 4.2) |
+| Sumico, Inc. | `Sumico/Logo/` (5 lockups with glow, PNG and SVG; flat versions in `no-glow/`, see Section 4.2) |
 
 ### Slides (`Masumi Family Brand Guide Slides/`)
 
@@ -2364,7 +2373,8 @@ Screenshots of `sources/cmo-xyz-brand-guide.html`, one per guide section. Re-cap
 | Folder | Contents | Section |
 |---|---|---|
 | `Sumico/Guide/` | Style sheet, lockup overview, do and don't sheets | 4.1 |
-| `Sumico/Logo/` | 5 lockup folders, each with PNG, SVG and transparent SVG in iris, white and scarlet | 4.2 |
+| `Sumico/Logo/` | 5 lockup folders with glow PNG, SVG and transparent SVG in iris and scarlet | 4.2 |
+| `Sumico/Logo/no-glow/` | Flat SVGs (iris, scarlet, white) and white PNGs, for specific use cases only | 4.2 |
 | `Sumico/X/` | `PFP/` and `Header/`, one folder per style, 3 colourways | 4.8 |
 | `Sumico/LinkedIn/Profile/` | `PFP/` and `Banner/`, one folder per style, 3 colourways | 4.8 |
 | `Sumico/LinkedIn/Company/` | `Logo/` and `Cover/`, one folder per style, 3 colourways | 4.8 |
