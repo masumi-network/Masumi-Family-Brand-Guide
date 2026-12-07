@@ -2155,8 +2155,11 @@ Every file comes in all 3 colourways. Names end in `-iris`, `-white` or `-scarle
 | `sumico-linkedin-pfp-s-<c>.png` | 400 x 400 | Simple S |
 | `sumico-linkedin-pfp-bleed-<c>.png` | 400 x 400 | S bleed |
 | `sumico-linkedin-banner-<c>.png` | 1584 x 396 | S off the edges, shifted right to clear the avatar |
+| `sumico-linkedin-banner-centred-<c>.png` | 1584 x 396 | S off the edges, centred, smaller S with more open space (same look as the link preview) |
 
 <img src="Sumico/LinkedIn/Profile/sumico-linkedin-banner-scarlet.png" width="600" alt="Sumico LinkedIn banner, scarlet">
+
+<img src="Sumico/LinkedIn/Profile/sumico-linkedin-banner-centred-iris.png" width="600" alt="Sumico LinkedIn banner, centred, iris">
 
 **LinkedIn company page** (`Sumico/LinkedIn/Company/`)
 
