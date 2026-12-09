@@ -2,7 +2,7 @@
 description: Brand and UI/UX source of truth for Masumi, Sokosumi, CMO.XYZ and Sumico, Inc.
 ---
 
-# Masumi family
+# Sumico, Inc. family
 
 > **Disclaimer: names will change.** Some product names in this guide are being renamed. This file uses the current names until the changes go live. This document will reflect the changes when they are approved and live.
 >
@@ -43,7 +43,7 @@ Masumi and Sokosumi share one brand system: one palette, one graphic language, a
 
 The Agentic family has multiple logos. Masumi is the payment layer, Sokosumi is the workplace OS and agent marketplace, and CMO.XYZ is the autonomous marketing agent. Marketing OS is the upcoming name for Sokosumi. The slide follows this guide: Inter, the shared neutrals, the xl radius, and black logos only. The dashed lines mark each wordmark's x-height and baseline.
 
-![The Agentic family logos](Masumi%20Family%20Brand%20Guide%20Slides/agentic-family-slide.png)
+![The Agentic family logos](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/agentic-family-slide.png)
 
 | Brand | Role | Logo |
 |---|---|---|
@@ -52,7 +52,7 @@ The Agentic family has multiple logos. Masumi is the payment layer, Sokosumi is 
 | Marketing OS | Upcoming name for Sokosumi | ![Marketing OS](logos/marketing-os/marketing-os-wordmark-black.svg) |
 | CMO.XYZ | Autonomous marketing agent | ![CMO.XYZ](logos/cmo-xyz/wordmark/cmo-xyz-dela-black.svg) |
 
-The slide is `Masumi Family Brand Guide Slides/agentic-family-slide.png` (16:9, 1920 by 1080 at 2x). Its editable source is `agentic-family-slide.html`.
+The slide is `Sumico, Inc. Family Brand Guide Slides/agentic-family-slide.png` (16:9, 1920 by 1080 at 2x). Its editable source is `agentic-family-slide.html`.
 
 ### Telling the brands apart
 
@@ -121,17 +121,17 @@ Nothing enters the clear space around the wordmark: no text, no other logos, no 
 | Below 30 px | 2x |
 | Above 30 px | 1x |
 
-![Logo clearspace, below 30 px height](Masumi%20Family%20Brand%20Guide%20Slides/logo-clearspace-below-30px.png)
+![Logo clearspace, below 30 px height](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/logo-clearspace-below-30px.png)
 
-![Logo clearspace, above 30 px height](Masumi%20Family%20Brand%20Guide%20Slides/logo-clearspace-above-30px.png)
+![Logo clearspace, above 30 px height](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/logo-clearspace-above-30px.png)
 
-The slides are in `Masumi Family Brand Guide Slides/`. Their editable source is `sources/logo-clearspace-slide.html`. Open it with `#1` or `#2` at the end of the address for the 1x or 2x version.
+The slides are in `Sumico, Inc. Family Brand Guide Slides/`. Their editable source is `sources/logo-clearspace-slide.html`. Open it with `#1` or `#2` at the end of the address for the 1x or 2x version.
 
 ### 1.4 Logo spacing
 
 When two logos sit side by side or stacked, keep 2x of space between them. x is the width of the "s" in the wordmark. The space is the same in a horizontal and a vertical arrangement. **Proposed:** the 2x value is measured from the spacing in the original partnerships slide. Confirm it.
 
-![Spacing between logos](Masumi%20Family%20Brand%20Guide%20Slides/logo-spacing.png)
+![Spacing between logos](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/logo-spacing.png)
 
 The editable source is `logo-spacing-slide.html`.
 
@@ -139,7 +139,7 @@ The editable source is `logo-spacing-slide.html`.
 
 When the Masumi logo sits next to a partner logo, size the partner logo optically so it carries the same visual weight as ours. Do not match height or width. Use a horizontal or vertical arrangement with the wordmark only.
 
-![Logo partnerships: correct and incorrect sizing](Masumi%20Family%20Brand%20Guide%20Slides/logo-partnerships.png)
+![Logo partnerships: correct and incorrect sizing](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/logo-partnerships.png)
 
 - **Correct (green check).** The partner logo is sized to look equal in weight to the wordmark, in a horizontal or a vertical arrangement.
 - **Incorrect (x).** The partner logo is too small, or it is enlarged to match the width of the wordmark.
@@ -167,7 +167,7 @@ All files are in the `logos/` folder next to this file, one subfolder per brand.
 
 ### 1.7 Color (Masumi and Sokosumi)
 
-![Masumi family color palette](Masumi%20Family%20Brand%20Guide%20Slides/color-palette-slide.png)
+![Masumi color palette](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/color-palette-slide.png)
 
 The Masumi palette is the palette for Masumi and Sokosumi. CMO.XYZ takes Iris Flower from it (Section 3, Color). It runs from pink through red and yellow, with softer tones taken from traditional Japanese colors. The primary is Iris Flower. Every other palette color is secondary.
 
@@ -347,13 +347,13 @@ shadcn/ui, Radix, and Tailwind are web only, so they do not cover native iOS and
 
 The typographic system uses a very limited set of weights and styles. It should feel simple and carry gravitas.
 
-![Typography](Masumi%20Family%20Brand%20Guide%20Slides/typography-slide-01-title.png)
+![Typography](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/typography-slide-01-title.png)
 
 **Typeface**
 
 - Masumi and Sokosumi use Inter. CMO.XYZ uses Dela Gothic One and PP Mori (Section 3). Web fallback: system-ui, -apple-system, Segoe UI, sans-serif.
 
-![Typeface: Inter](Masumi%20Family%20Brand%20Guide%20Slides/typography-slide-02-typeface.png)
+![Typeface: Inter](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/typography-slide-02-typeface.png)
 
 **Weights**
 
@@ -368,7 +368,7 @@ The typographic system uses a very limited set of weights and styles. It should 
 - Medium and Semibold are used sparingly, to keep a cohesive visual flow with Regular.
 - Do not mix weights inside one headline.
 
-![Weights](Masumi%20Family%20Brand%20Guide%20Slides/typography-slide-03-weights.png)
+![Weights](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/typography-slide-03-weights.png)
 
 **Typescale**
 
@@ -405,7 +405,7 @@ The typographic system uses a very limited set of weights and styles. It should 
 | Inter Light | 96 | 86 | -5% |
 | Inter Light | 110 | 104 | -5% |
 
-![Typescale](Masumi%20Family%20Brand%20Guide%20Slides/typography-slide-04-typescale.png)
+![Typescale](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/typography-slide-04-typescale.png)
 
 **Product UI roles**
 
@@ -417,9 +417,9 @@ The typographic system uses a very limited set of weights and styles. It should 
 - Align type in two ways only: left-aligned or centered. Never right-align or force-justify type.
 - The same goes for paragraphs.
 
-![Alignment of headlines](Masumi%20Family%20Brand%20Guide%20Slides/typography-slide-05-alignment-headlines.png)
+![Alignment of headlines](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/typography-slide-05-alignment-headlines.png)
 
-![Alignment of paragraphs](Masumi%20Family%20Brand%20Guide%20Slides/typography-slide-06-alignment-paragraphs.png)
+![Alignment of paragraphs](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/typography-slide-06-alignment-paragraphs.png)
 
 **Rules**
 
@@ -432,7 +432,7 @@ The typographic system uses a very limited set of weights and styles. It should 
 - Avoid overly wide tracking.
 - Avoid mixed weights within a single headline.
 
-![Typography don'ts](Masumi%20Family%20Brand%20Guide%20Slides/typography-slide-07-donts.png)
+![Typography don'ts](Sumico,%20Inc.%20Family%20Brand%20Guide%20Slides/typography-slide-07-donts.png)
 
 #### 1.10.4 Layout
 
@@ -688,9 +688,9 @@ See Section 1.9. Gradients use the shared Masumi palette.
 ## 3. CMO.XYZ
 
 > [!TIP]
-> **See the visual brand guide:** [CMO.XYZ brand guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html). Every logo, colour, typeface, mascot pose and rule on one page. For the UI, see the [CMO.XYZ UI guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html).
+> **See the visual brand guide:** [CMO.XYZ brand guide](https://masumi-network.github.io/Sumico-Inc-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html). Every logo, colour, typeface, mascot pose and rule on one page. For the UI, see the [CMO.XYZ UI guide](https://masumi-network.github.io/Sumico-Inc-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html).
 >
-> [![CMO.XYZ brand guide preview](sources/cmo-xyz-brand-guide-preview.png)](https://masumi-network.github.io/Masumi-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html)
+> [![CMO.XYZ brand guide preview](sources/cmo-xyz-brand-guide-preview.png)](https://masumi-network.github.io/Sumico-Inc-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html)
 >
 > The images in this section are screenshots of that guide. The text and tables next to them are the source of truth.
 
@@ -702,9 +702,9 @@ The brand feels plain, direct, and grounded in data. Confidence comes from doing
 
 ### 3.2 Brand identity
 
-CMO.XYZ is separate from the Masumi family. It is getting its own branding and logos, so this section is its own source of truth.
+CMO.XYZ is separate from the Masumi brand. It is getting its own branding and logos, so this section is its own source of truth.
 
-- **Visual guide:** the [CMO.XYZ brand guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html) shows the approved logos, colour, type, mascot and usage rules.
+- **Visual guide:** the [CMO.XYZ brand guide](https://masumi-network.github.io/Sumico-Inc-Family-Brand-Guide/sources/cmo-xyz-brand-guide.html) shows the approved logos, colour, type, mascot and usage rules.
 - **Personality:** playful, smart, friendly.
 - **Palette:** white, black and Iris Flower `#FF51FF`, in a white-led 60 / 30 / 10 balance.
 - **Typefaces:** Dela Gothic One for headlines, PP Mori for body text. Product UI uses Inter (Section 3.14).
@@ -849,7 +849,7 @@ Example responses from the current live build:
 |---|---|
 | Product and positioning | Locked |
 | Voice and tone | Locked |
-| Brand identity | Separate from the Masumi family, in progress |
+| Brand identity | Separate from the Masumi brand, in progress |
 | Typeface | Locked (Dela Gothic One, PP Mori) |
 | Colors | Locked (white, black, Iris Flower) |
 | Logo | Locked |
@@ -955,9 +955,9 @@ CMO.XYZ has no set graphic language. It follows Section 1.9: gradients and UI or
 Every CMO.XYZ screen follows these rules. They were approved piece by piece and replace Section 1.10 for CMO.XYZ. The text and tables are the source of truth, the images show them.
 
 > [!TIP]
-> **See the visual guide:** [CMO.XYZ UI guide](https://masumi-network.github.io/Masumi-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html). It is one web page with every part, live, in light and dark.
+> **See the visual guide:** [CMO.XYZ UI guide](https://masumi-network.github.io/Sumico-Inc-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html). It is one web page with every part, live, in light and dark.
 >
-> [![CMO.XYZ UI guide preview](UI/cmo-xyz-ui-guide-preview.png)](https://masumi-network.github.io/Masumi-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html)
+> [![CMO.XYZ UI guide preview](UI/cmo-xyz-ui-guide-preview.png)](https://masumi-network.github.io/Sumico-Inc-Family-Brand-Guide/UI/cmo-xyz-ui-guide.html)
 
 **To build with it:** load `UI/cmo-xyz-buttons.css` first, then `UI/cmo-xyz-ui.css`. Put `.cmo-light` or `.cmo-dark` on a parent to pick the theme.
 
@@ -2330,23 +2330,23 @@ All paths are relative to this file. Keep this file and these folders together.
 | CMO.XYZ | `logos/cmo-xyz/Favicon/` (favicon and app icons, Iris background) |
 | Sumico, Inc. | `Sumico/Logo/` (5 lockups with glow, PNG and SVG; flat versions in `no-glow/`, see Section 4.2) |
 
-### Slides (`Masumi Family Brand Guide Slides/`)
+### Slides (`Sumico, Inc. Family Brand Guide Slides/`)
 
 | Slide | File | Section |
 |---|---|---|
-| The Agentic family | `Masumi Family Brand Guide Slides/agentic-family-slide.png` | Overview |
-| Logo clearspace, below 30 px | `Masumi Family Brand Guide Slides/logo-clearspace-below-30px.png` | 1, Logo clearspace |
-| Logo clearspace, above 30 px | `Masumi Family Brand Guide Slides/logo-clearspace-above-30px.png` | 1, Logo clearspace |
-| Spacing between logos | `Masumi Family Brand Guide Slides/logo-spacing.png` | 1, Logo spacing |
-| Logo partnerships | `Masumi Family Brand Guide Slides/logo-partnerships.png` | 1, Logo partnerships |
-| Color palette | `Masumi Family Brand Guide Slides/color-palette-slide.png` | 1, Color |
-| Typography title | `Masumi Family Brand Guide Slides/typography-slide-01-title.png` | 1.10.3 |
-| Typeface | `Masumi Family Brand Guide Slides/typography-slide-02-typeface.png` | 1.10.3 |
-| Weights | `Masumi Family Brand Guide Slides/typography-slide-03-weights.png` | 1.10.3 |
-| Typescale | `Masumi Family Brand Guide Slides/typography-slide-04-typescale.png` | 1.10.3 |
-| Alignment, headlines | `Masumi Family Brand Guide Slides/typography-slide-05-alignment-headlines.png` | 1.10.3 |
-| Alignment, paragraphs | `Masumi Family Brand Guide Slides/typography-slide-06-alignment-paragraphs.png` | 1.10.3 |
-| Typography don'ts | `Masumi Family Brand Guide Slides/typography-slide-07-donts.png` | 1.10.3 |
+| The Agentic family | `Sumico, Inc. Family Brand Guide Slides/agentic-family-slide.png` | Overview |
+| Logo clearspace, below 30 px | `Sumico, Inc. Family Brand Guide Slides/logo-clearspace-below-30px.png` | 1, Logo clearspace |
+| Logo clearspace, above 30 px | `Sumico, Inc. Family Brand Guide Slides/logo-clearspace-above-30px.png` | 1, Logo clearspace |
+| Spacing between logos | `Sumico, Inc. Family Brand Guide Slides/logo-spacing.png` | 1, Logo spacing |
+| Logo partnerships | `Sumico, Inc. Family Brand Guide Slides/logo-partnerships.png` | 1, Logo partnerships |
+| Color palette | `Sumico, Inc. Family Brand Guide Slides/color-palette-slide.png` | 1, Color |
+| Typography title | `Sumico, Inc. Family Brand Guide Slides/typography-slide-01-title.png` | 1.10.3 |
+| Typeface | `Sumico, Inc. Family Brand Guide Slides/typography-slide-02-typeface.png` | 1.10.3 |
+| Weights | `Sumico, Inc. Family Brand Guide Slides/typography-slide-03-weights.png` | 1.10.3 |
+| Typescale | `Sumico, Inc. Family Brand Guide Slides/typography-slide-04-typescale.png` | 1.10.3 |
+| Alignment, headlines | `Sumico, Inc. Family Brand Guide Slides/typography-slide-05-alignment-headlines.png` | 1.10.3 |
+| Alignment, paragraphs | `Sumico, Inc. Family Brand Guide Slides/typography-slide-06-alignment-paragraphs.png` | 1.10.3 |
+| Typography don'ts | `Sumico, Inc. Family Brand Guide Slides/typography-slide-07-donts.png` | 1.10.3 |
 
 ### CMO.XYZ brand guide images (`CMO.XYZ Brand Guide Images/`)
 
