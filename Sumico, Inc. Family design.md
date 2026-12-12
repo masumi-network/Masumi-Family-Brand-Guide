@@ -2314,6 +2314,27 @@ Work that is underway and not final. Do not treat any of it as locked. When an i
 
 All paths are relative to this file. Keep this file and these folders together.
 
+### Social accounts
+
+Every public account for the family. Last checked 2026-12-11. When an account opens, closes or changes its name, update this list.
+
+| Brand | Platform | Account | Status |
+|---|---|---|---|
+| CMO.XYZ | X | [@CMO_XYZ](https://x.com/CMO_XYZ) | Live |
+| CMO.XYZ | LinkedIn | [CMO.XYZ](https://www.linkedin.com/showcase/cmo-xyz/) | Live, a showcase page under Sumico, Inc. |
+| Sumico, Inc. | LinkedIn | [Sumico, Inc.](https://www.linkedin.com/company/sumico-inc) | Live |
+| Sokosumi | X | [@Sokosumi](https://x.com/Sokosumi) | Live |
+| Masumi | X | [@MasumiNetwork](https://x.com/MasumiNetwork) | Live |
+| Masumi | LinkedIn | [Masumi](https://www.linkedin.com/company/masumi-network) | Live |
+| Masumi | YouTube | [@Masumi-Network](https://www.youtube.com/@Masumi-Network) | Live, also used for Sokosumi videos |
+| Masumi | Instagram | [@masuminetwork](https://www.instagram.com/masuminetwork/) | Live, owner to confirm |
+| Masumi | TikTok | [@masumi.network](https://www.tiktok.com/@masumi.network) | Live, owner to confirm |
+| Masumi | Discord | [Masumi server](https://discord.com/invite/aj4QfnTS92) | Live, shared with Sokosumi |
+| Masumi | Telegram | [Masumi group](https://t.me/+igMz0AazR-cwMzJi) | Live, linked from sokosumi.com |
+| All brands | GitHub | [masumi-network](https://github.com/masumi-network) | Live, shown as Sumico, Inc. |
+
+Never put passwords, login emails or recovery codes in this file.
+
 ### Logos (`logos/`)
 
 | Brand | File |
